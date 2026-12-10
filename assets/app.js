@@ -153,7 +153,7 @@ function cardHtml(p) {
       <div class="thumb">${img(p)}${(p.favorites || 0) >= 50 ? '<span class="badge hot">Bestseller</span>' : p.digital ? '<span class="badge">Digital</span>' : ""}<span class="quick">Quick view</span>${heartBtn(p)}</div>
       <div class="card-body">
         <div class="card-cat">${esc(p.category || "")}</div>
-        <div class="card-title">${esc(p.title)}</div>
+        <div class="card-title">${p.slug ? `<a href="p/${esc(p.slug)}/">${esc(p.title)}</a>` : esc(p.title)}</div>
         <div class="card-meta">
           <div><div class="price">${money(p.price, p.currency)}</div>${p.favorites ? `<div class="fav">${compact(p.favorites)} favorites</div>` : ""}</div>
           <button class="add" data-add="${p.id}" aria-label="Add to cart" title="Add to cart">${CART_PLUS}</button>
@@ -190,6 +190,7 @@ function openProduct(id) {
       <div class="desc">${esc(p.description || "")}</div>
       ${p.tags?.length ? `<div class="tags">${p.tags.slice(0, 10).map((t) => `<span>${esc(t)}</span>`).join("")}</div>` : ""}
       ${checkoutButtons(p)}
+      ${p.slug ? `<a class="full-link" href="p/${esc(p.slug)}/">View full details & all photos →</a>` : ""}
       <div class="actions">
         <button class="btn btn-ghost icon-btn" data-add="${p.id}" aria-label="Add to cart" title="Add to cart">${CART_PLUS}</button>
         ${heartBtn(p, "btn btn-ghost icon-btn heart-btn")}
@@ -387,6 +388,7 @@ document.addEventListener("click", async (e) => {
   if (ct) { state.category = ct.dataset.catTile; renderCategories(); render(); $("#shop").scrollIntoView({ behavior: "smooth" }); return; }
   const tile = t.closest("[data-open]");
   if (tile) { $("#favDrawer").hidden = true; return openProduct(tile.dataset.open); }
+  if (t.closest("a[href]")) return; // real links (e.g. the product page) just navigate
   const card = t.closest(".card");
   if (card) openProduct(card.dataset.id);
 });

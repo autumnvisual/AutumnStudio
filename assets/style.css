@@ -430,3 +430,8 @@ h1,h2,h3{letter-spacing:-.02em}
 .review-sm blockquote{font-size:.88rem}
 .buy-group .btn{white-space:nowrap}
 .static-reviews{display:flex;gap:16px;padding:0 32px;overflow-x:auto}
+
+/* links to the generated product pages */
+.card-title a{color:inherit}.card-title a:hover{color:var(--brand)}
+.full-link{display:inline-block;margin:14px 0 2px;font-weight:600;color:var(--brand)}.full-link:hover{text-decoration:underline}
+
