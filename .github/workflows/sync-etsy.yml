@@ -1,9 +1,9 @@
-name: Sync products
+name: Sync products (backup - normally synced from AuTuMN HQ)
 
+# Products are normally pushed by AuTuMN HQ (Pusat Kontrol -> Website). This workflow is only a manual backup
+# and needs the ETSY_* / GUMROAD_ACCESS_TOKEN repository secrets to work.
 on:
-  schedule:
-    - cron: "0 */6 * * *"   # every 6 hours
-  workflow_dispatch:         # manual "Run workflow" button
+  workflow_dispatch:
 
 permissions:
   contents: write

@@ -302,7 +302,7 @@ function openAuth(mode = "signin", reason = "") {
       </div>
       <button class="btn btn-ghost full" data-acct="signout">Sign out</button>`;
   } else if (!auth.enabled) {
-    html = `<div class="auth-head"><h3>Accounts coming soon</h3><p class="muted">Customer accounts are being set up. Please check back shortly — meanwhile you can buy any product directly with <b>Buy now</b>.</p></div>`;
+    html = `<div class="auth-head"><h3>Accounts coming soon</h3><p class="muted">Customer accounts are being set up. Please check back shortly — meanwhile you can buy any product directly on Etsy or Gumroad from its product page.</p></div>`;
   } else {
     const up = mode === "signup";
     html = `

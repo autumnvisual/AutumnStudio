@@ -2,7 +2,22 @@
 
 Website toko statis (GitHub Pages). Produk disinkronkan otomatis dari **Etsy** dan/atau **Gumroad** setiap 6 jam lewat GitHub Actions. Tombol checkout mengarah langsung ke Gumroad atau Etsy.
 
-## Setup sekali saja
+## Sync produk dari AuTuMN HQ (cara utama)
+
+Produk, foto, harga (dikonversi ke USD), kategori (Shop Sections), ulasan, dan statistik toko dikirim ke website langsung dari **AuTuMN HQ**, memakai kredensial Etsy/Gumroad yang sudah ada di HQ.
+
+1. Buat token GitHub: github.com → Settings → Developer settings → **Fine-grained tokens** → Generate new token.
+   - Repository access: **Only select repositories** → `AutumnStudio`
+   - Permissions → Repository → **Contents: Read and write**
+2. Buka HQ → **CORE → Pusat Kontrol → tab 🌐 Website**:
+   - Toko sumber: **AuTuMN VISUAL**
+   - Repository: `autumnvisual/AutumnStudio`
+   - Tempel token → **Tes koneksi** → **⇄ Sync website sekarang**
+3. Opsional: centang **Sync otomatis setiap N jam** (berjalan selama HQ terbuka).
+
+Workflow GitHub Actions di `.github/workflows` hanya cadangan manual.
+
+## Setup sekali saja (cara lama via GitHub Actions)
 
 1. **Upload folder ini ke repository GitHub** (misal `autumnstudio`).
 2. Di repository: **Settings → Secrets and variables → Actions → Secrets**, tambahkan yang Anda pakai:
