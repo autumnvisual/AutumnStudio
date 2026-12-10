@@ -1,0 +1,19 @@
+{
+  "updated_at": null,
+  "shop": { "sales": 0, "rating": 0, "reviews": 0, "since": null, "sample": true },
+  "reviews": [
+    { "rating": 5, "text": "Sample review — real Etsy reviews will appear here automatically after the first sync.", "date": 0, "listing_id": "1", "product": "Sample Product — Modern House Plan" },
+    { "rating": 5, "text": "Sample review — only genuine 4★ and 5★ reviews with written feedback are shown.", "date": 0, "listing_id": "2", "product": "Sample Product — Elevation Drawing Set" },
+    { "rating": 4, "text": "Sample review — this placeholder disappears once your shop data is synced.", "date": 0, "listing_id": "3", "product": "Sample Product — Studio Apartment Layout" }
+  ],
+  "products": [
+    { "id": "1", "title": "Sample Product — Modern House Plan", "description": "Placeholder data. Run the 'Sync products' workflow to load your real products.", "price": 49, "currency": "USD", "url": "https://autumnvisualplans.etsy.com", "gumroad": "https://gumroad.com", "images": ["assets/samples/plan1.svg", "assets/samples/plan2.svg"], "tags": ["house plan", "modern"], "category": "House Plans", "favorites": 120, "digital": true, "created": 8 },
+    { "id": "2", "title": "Sample Product — Elevation Drawing Set", "description": "Placeholder data.", "price": 29, "currency": "USD", "url": "https://autumnvisualplans.etsy.com", "images": ["assets/samples/plan2.svg"], "tags": ["elevation"], "category": "Drawings", "favorites": 84, "digital": true, "created": 7 },
+    { "id": "3", "title": "Sample Product — Studio Apartment Layout", "description": "Placeholder data.", "price": 19, "currency": "USD", "url": "https://autumnvisualplans.etsy.com", "images": ["assets/samples/plan1.svg"], "tags": ["apartment"], "category": "House Plans", "favorites": 66, "digital": true, "created": 6 },
+    { "id": "4", "title": "Sample Product — Presentation Board Template", "description": "Placeholder data.", "price": 12, "currency": "USD", "url": "https://autumnvisualplans.etsy.com", "images": ["assets/samples/plan2.svg"], "tags": ["template"], "category": "Templates", "favorites": 41, "digital": true, "created": 5 },
+    { "id": "5", "title": "Sample Product — Tiny House Plan", "description": "Placeholder data.", "price": 35, "currency": "USD", "url": "https://autumnvisualplans.etsy.com", "images": ["assets/samples/plan1.svg"], "tags": ["tiny house"], "category": "House Plans", "favorites": 37, "digital": true, "created": 4 },
+    { "id": "6", "title": "Sample Product — Section Detail Pack", "description": "Placeholder data.", "price": 15, "currency": "USD", "url": "https://autumnvisualplans.etsy.com", "images": ["assets/samples/plan2.svg"], "tags": ["section"], "category": "Drawings", "favorites": 22, "digital": true, "created": 3 },
+    { "id": "7", "title": "Sample Product — Portfolio Layout Template", "description": "Placeholder data.", "price": 9, "currency": "USD", "url": "https://autumnvisualplans.etsy.com", "images": ["assets/samples/plan1.svg"], "tags": ["portfolio"], "category": "Templates", "favorites": 18, "digital": true, "created": 2 },
+    { "id": "8", "title": "Sample Product — Cabin Floor Plan", "description": "Placeholder data.", "price": 39, "currency": "USD", "url": "https://autumnvisualplans.etsy.com", "images": ["assets/samples/plan2.svg"], "tags": ["cabin"], "category": "House Plans", "favorites": 9, "digital": true, "created": 1 }
+  ]
+}

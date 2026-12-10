@@ -1,0 +1,5 @@
+# Local tool settings (not part of the website)
+.claude/
+Thumbs.db
+desktop.ini
+.DS_Store

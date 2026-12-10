@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autumn Studio — Architecture Plans & Visual Templates</title>
+  <meta name="description" content="Autumn Studio: architectural plans and visual templates, ready for instant download.">
+  <meta property="og:title" content="Autumn Studio — Architecture Plans & Visual Templates">
+  <meta property="og:description" content="Architectural plans and visual templates, ready for instant download.">
+  <meta property="og:image" content="assets/logo.png">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#111111">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Autumn Studio","description":"Architectural plans and visual templates.","logo":"assets/logo.png","sameAs":["https://autumnvisualplans.etsy.com"]}
+  </script>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="logo"><img src="assets/logo.png" alt="Autumn Studio — Architecture"></a>
+      <nav class="nav">
+        <a href="#shop">Shop</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="search">
+        <input id="search" type="search" placeholder="Search plans & templates…" aria-label="Search products">
+      </div>
+      <button class="cart-btn" id="accountBtn" aria-label="Account" title="Account">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+        <span id="accountDot" class="dot" hidden></span>
+      </button>
+      <button class="cart-btn" id="favBtn" aria-label="Favorites" title="Favorites">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7.5-4.6-9.5-9.2C1 8.3 3.2 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.8 0 6 3.8 4.5 7.3C19.5 16.4 12 21 12 21z"/></svg>
+        <span id="favCount">0</span>
+      </button>
+      <button class="cart-btn" id="cartBtn" aria-label="Cart" title="Cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6 5 2H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
+        <span id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span>Architecture · Design · Planning</p>
+        <h1>Thoughtful plans, <em>built</em> to inspire.</h1>
+        <p class="lead">Architectural plans and visual templates crafted by Autumn Studio — ready to download and use today.</p>
+        <div class="hero-cta">
+          <a href="#shop" class="btn btn-primary btn-lg">Browse collection <span aria-hidden="true">→</span></a>
+          <a href="#how" class="btn btn-outline btn-lg">How it works</a>
+        </div>
+        <ul class="hero-points">
+          <li>Instant download</li>
+          <li>Secure checkout</li>
+          <li>Designer support</li>
+        </ul>
+        <div class="hero-rating" id="heroRating" hidden></div>
+      </div>
+      <div class="hero-showcase" id="heroShowcase"></div>
+    </div>
+  </section>
+
+  <section class="values">
+    <div class="container values-grid">
+      <div><span><svg class="ico" viewBox="0 0 24 24"><path d="M4 20V4l16 16z"/><path d="M8 16v-4.5l4.5 4.5z"/></svg></span><b>Designed by architects</b><p>Every plan is drawn with real-world proportions and detail.</p></div>
+      <div><span><svg class="ico" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5"/><path d="M4 16v4h16v-4"/></svg></span><b>Instant download</b><p>Get your files right after purchase — no waiting.</p></div>
+      <div><span><svg class="ico" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><b>Secure checkout</b><p>Payments handled by trusted, encrypted platforms.</p></div>
+      <div><span><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><b>Friendly support</b><p>Questions about a file? We're happy to help.</p></div>
+    </div>
+  </section>
+
+  <section class="stats" id="stats" hidden>
+    <div class="container stats-grid" id="statsGrid"></div>
+    <div class="ticker marquee" id="statsTicker" hidden></div>
+  </section>
+
+  <section class="container section" id="cats-wrap">
+    <div class="section-head"><h2>Shop by category</h2></div>
+    <div class="cat-grid" id="catTiles"></div>
+  </section>
+
+  <section class="container section" id="bestsellers-wrap">
+    <div class="section-head"><h2>Bestsellers</h2><a href="#shop" class="link">View all →</a></div>
+    <div class="grid" id="bestsellers"></div>
+  </section>
+
+  <main class="container section" id="shop">
+    <div class="section-head"><h2>All products</h2><p class="result-info" id="resultInfo"></p></div>
+    <div class="toolbar">
+      <div class="chips" id="categories"></div>
+      <select id="sort" aria-label="Sort by">
+        <option value="newest">Newest</option>
+        <option value="popular">Most popular</option>
+        <option value="price-asc">Price: low to high</option>
+        <option value="price-desc">Price: high to low</option>
+      </select>
+    </div>
+    <div class="ticker ticker-light marquee" id="shopTicker" hidden></div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No products match your search.</p>
+  </main>
+
+  <section class="how" id="how">
+    <div class="container">
+      <p class="eyebrow center">Simple process</p>
+      <h2 class="center">How it works</h2>
+      <div class="steps">
+        <div><i>01</i><b>Choose a design</b><p>Browse the collection and open any product to see previews and details.</p></div>
+        <div><i>02</i><b>Checkout securely</b><p>Click <em>Buy now</em> and complete payment on our secure checkout partner.</p></div>
+        <div><i>03</i><b>Download & use</b><p>Your files are delivered instantly to your email and account.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section" id="reviews-wrap" hidden>
+    <p class="eyebrow center">Customer reviews</p>
+    <h2 class="center sec-title">Loved by customers</h2>
+    <p class="center muted" id="reviewSummary"></p>
+    <div class="reviews" id="reviews"></div>
+  </section>
+
+  <section class="about">
+    <div class="container about-inner">
+      <div class="about-art"><img src="assets/logo.png" alt="Autumn Studio"></div>
+      <div>
+        <p class="eyebrow">About the studio</p>
+        <h2>Precision of architecture, made accessible.</h2>
+        <p class="muted">Autumn Studio creates architectural plans and visual templates with the same care we put into real design work — clear drawings, considered proportions and files that are easy to use.</p>
+        <ul class="checks">
+          <li>Clean, well-organized files</li>
+          <li>Clear descriptions of what's included</li>
+          <li>Personal support from the designer</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section faq" id="faq">
+    <p class="eyebrow center">Questions</p>
+    <h2 class="center">Frequently asked questions</h2>
+    <details><summary>How do I receive my files?</summary><p>Right after payment you get a download link by email and in your account on the checkout platform. Files are digital — nothing is shipped.</p></details>
+    <details><summary>What file formats are included?</summary><p>Each product description lists exactly which files and formats are included. Please check it before purchasing.</p></details>
+    <details><summary>Can I use the designs commercially?</summary><p>Usage terms are stated on each product page. If you need a commercial or extended license, contact us before purchasing.</p></details>
+    <details><summary>Can I get a refund?</summary><p>Because files are delivered instantly, digital purchases are generally non-refundable. If a file is faulty or missing, contact us and we will fix it.</p></details>
+    <details><summary>Do you take custom requests?</summary><p>Yes — reach out with your idea and we'll let you know if we can help.</p></details>
+  </section>
+
+  <section class="container">
+    <div class="cta-banner">
+      <div><h2>Ready to start your next project?</h2><p>Browse the full collection and download instantly.</p></div>
+      <a href="#shop" class="btn btn-brand">Explore the collection →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo"><img src="assets/logo.png" alt="Autumn Studio"></a>
+        <p class="muted">Architectural plans and visual templates, crafted with care.</p>
+      </div>
+      <div><h4>Shop</h4><a href="#shop">All products</a><a href="#bestsellers-wrap">Bestsellers</a></div>
+      <div><h4>Help</h4><a href="#how">How it works</a><a href="#faq">FAQ</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Autumn Studio. All rights reserved.</span><span class="fb-trust"><svg class="ico" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Secure checkout · Instant download</span></div>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close aria-label="Close">✕</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <aside class="drawer" id="drawer" hidden>
+    <div class="modal-backdrop" data-close-cart></div>
+    <div class="drawer-panel">
+      <div class="drawer-head"><h3>Your cart</h3><button data-close-cart aria-label="Close">✕</button></div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="drawer-foot">
+        <div class="total"><span>Total</span><b id="cartTotal">–</b></div>
+      </div>
+    </div>
+  </aside>
+
+  <aside class="drawer" id="favDrawer" hidden>
+    <div class="modal-backdrop" data-close-fav></div>
+    <div class="drawer-panel">
+      <div class="drawer-head"><h3>Favorites</h3><button data-close-fav aria-label="Close">✕</button></div>
+      <div id="favItems" class="cart-items"></div>
+    </div>
+  </aside>
+
+  <!-- Account modal -->
+  <div class="modal" id="authModal" hidden>
+    <div class="modal-backdrop" data-close-auth></div>
+    <div class="auth-card" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close-auth aria-label="Close">✕</button>
+      <div id="authBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>
