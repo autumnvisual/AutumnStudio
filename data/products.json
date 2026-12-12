@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:12:20Z",
+  "updated_at": "2026-12-12T12:25:27Z",
   "shop": {
     "sales": 193,
     "rating": 4.89,
@@ -182,6 +182,7 @@
       "favorites": 18,
       "digital": false,
       "created": 1780333482,
+      "video": "https://v.etsystatic.com/c/video/upload/ac_none,du_15,q_auto:good/yl6mozobfk5h8allergo.mp4",
       "price_orig": 505000.0,
       "currency_orig": "IDR",
       "slug": "14x40-modern-tiny-house-plans-2-bedroom-off-grid-cabin-blueprint"
@@ -229,6 +230,7 @@
       "favorites": 0,
       "digital": false,
       "created": 1797041122,
+      "video": "https://v.etsystatic.com/e/videos/df0c/4dddece7-d3a5-4cc8-83ec-31fe5821c452/vid_v1.mp4",
       "price_orig": 460000.0,
       "currency_orig": "IDR",
       "slug": "7x8-outdoor-sauna-plans-compact-backyard-glass-front-modern-single"
@@ -272,6 +274,7 @@
       "favorites": 17,
       "digital": false,
       "created": 1780388428,
+      "video": "https://v.etsystatic.com/e/videos/79bb/34457801-d826-4d21-9ae8-5a788a0c9fba/vid_v1.mp4",
       "price_orig": 380000.0,
       "currency_orig": "IDR",
       "slug": "12x32-off-grid-cabin-plans-tiny-home-blueprint-diy-small-cottage"
@@ -319,6 +322,7 @@
       "favorites": 0,
       "digital": false,
       "created": 1796553120,
+      "video": "https://v.etsystatic.com/e/videos/74d9/6bd5bb74-c2a3-465d-aec8-ecffe496faaf/vid_v1.mp4",
       "price_orig": 460000.0,
       "currency_orig": "IDR",
       "slug": "outdoor-sauna-plans-7x8-glass-front-backyard-blueprint-pdf-build-guide"
@@ -357,6 +361,7 @@
       "favorites": 0,
       "digital": false,
       "created": 1790389121,
+      "video": "https://v.etsystatic.com/e/videos/2284/57f56b89-b720-4542-b1b1-b020b472ad5c/vid_v1.mp4",
       "price_orig": 380000.0,
       "currency_orig": "IDR",
       "slug": "8x14-studio-shed-plans-backyard-office-blueprint-modern-lean-to-diy"
@@ -400,6 +405,7 @@
       "favorites": 32,
       "digital": false,
       "created": 1736146002,
+      "video": "https://v.etsystatic.com/c/video/upload/ac_none,du_15,q_auto:good/yvh1ztswd1iwgzrpwptz.mp4",
       "price_orig": 380000.0,
       "currency_orig": "IDR",
       "slug": "modern-farmhouse-house-plan-2-story-home-basement-1-601-sqft"
@@ -486,6 +492,7 @@
       "favorites": 4,
       "digital": false,
       "created": 1775116812,
+      "video": "https://v.etsystatic.com/e/videos/592a/a55e7305-3507-4e38-a075-f569b31049c2/vid_v1.mp4",
       "price_orig": 380000.0,
       "currency_orig": "IDR",
       "slug": "14x44-off-grid-cabin-plans-southern-home-style-tiny-house-blueprint"
@@ -573,6 +580,7 @@
       "favorites": 19,
       "digital": false,
       "created": 1781972110,
+      "video": "https://v.etsystatic.com/e/videos/f8ef/953e5c3b-b4a7-4e1c-94d0-cb1a21f2a10a/vid_v1.mp4",
       "price_orig": 505000.0,
       "currency_orig": "IDR",
       "slug": "12x16-airbnb-cabin-plans-tiny-house-with-loft-diy-small-backyard"
@@ -835,6 +843,7 @@
       "favorites": 10,
       "digital": false,
       "created": 1774701582,
+      "video": "https://v.etsystatic.com/e/videos/db85/fee7f2b1-4d8f-4e78-bbc6-77803dcc6caf/vid_v1.mp4",
       "price_orig": 380000.0,
       "currency_orig": "IDR",
       "slug": "12x40-off-grid-cabin-plans-480-sq-ft-tiny-house-modern-rustic"
@@ -880,6 +889,7 @@
       "favorites": 16,
       "digital": false,
       "created": 1780066915,
+      "video": "https://v.etsystatic.com/e/videos/3827/9a2c8647-5834-49e3-a5aa-1f0e0e1cfb63/vid_v1.mp4",
       "price_orig": 480000.0,
       "currency_orig": "IDR",
       "slug": "14x40-tiny-house-plans-2-bedroom-plan-diy-starter-cabin"
@@ -922,6 +932,7 @@
       "favorites": 21,
       "digital": false,
       "created": 1776947592,
+      "video": "https://v.etsystatic.com/c/video/upload/ac_none,du_15,q_auto:good/xcysjqs6c89d4ubqhx0x.mp4",
       "price_orig": 200000.0,
       "currency_orig": "IDR",
       "slug": "diy-mud-kitchen-plans-for-kids-wooden-backyard-sensory-table-build"
@@ -965,6 +976,7 @@
       "favorites": 15,
       "digital": false,
       "created": 1774700934,
+      "video": "https://v.etsystatic.com/e/videos/cde3/d154138a-4f41-4b6d-84f8-2caea4b87760/vid_v1.mp4",
       "price_orig": 380000.0,
       "currency_orig": "IDR",
       "slug": "14x32-off-grid-cabin-plans-448-sq-ft-tiny-house-blueprints"
@@ -1006,6 +1018,7 @@
       "favorites": 9,
       "digital": false,
       "created": 1776867911,
+      "video": "https://v.etsystatic.com/e/videos/99fd/f50e265b-02ba-4d22-ac12-82d2a6811a6d/vid_v1.mp4",
       "price_orig": 380000.0,
       "currency_orig": "IDR",
       "slug": "16x24-a-frame-house-loft-cabin-plans-modern-tiny-home-blueprint"
@@ -1044,6 +1057,7 @@
       "favorites": 3,
       "digital": false,
       "created": 1790388586,
+      "video": "https://v.etsystatic.com/e/videos/a918/2e406362-70f0-4729-a62f-486c442ed515/vid_v1.mp4",
       "price_orig": 380000.0,
       "currency_orig": "IDR",
       "slug": "8x12-studio-shed-plans-backyard-office-blueprint-lean-to-woodworking"
@@ -1089,6 +1103,7 @@
       "favorites": 5,
       "digital": false,
       "created": 1790663890,
+      "video": "https://v.etsystatic.com/e/videos/da8b/5ad7900b-a4f9-4dcb-ab71-602891ca9958/vid_v1.mp4",
       "price_orig": 505000.0,
       "currency_orig": "IDR",
       "slug": "12x20-off-grid-cabin-plans-tiny-house-with-loft-diy-small-blueprint"
@@ -1132,6 +1147,7 @@
       "favorites": 45,
       "digital": false,
       "created": 1774699681,
+      "video": "https://v.etsystatic.com/e/videos/a103/0281807f-6014-47da-a9f8-5c443e4823ee/vid_v1.mp4",
       "price_orig": 480000.0,
       "currency_orig": "IDR",
       "slug": "12x24-off-grid-cabin-plan-tiny-house-loft-starter-home-design"
@@ -1170,6 +1186,7 @@
       "favorites": 8,
       "digital": false,
       "created": 1790387952,
+      "video": "https://v.etsystatic.com/e/videos/ea56/abffa715-a6d6-4c45-ae61-58fb20acdb49/vid_v1.mp4",
       "price_orig": 380000.0,
       "currency_orig": "IDR",
       "slug": "8x12-studio-shed-plans-backyard-office-blueprint-lean-to-diy-building"
@@ -1210,6 +1227,7 @@
       "favorites": 7,
       "digital": false,
       "created": 1789822502,
+      "video": "https://v.etsystatic.com/e/videos/9356/d053681a-ef59-4c90-a1d7-fb9beb1a2573/vid_v1.mp4",
       "price_orig": 605000.0,
       "currency_orig": "IDR",
       "slug": "12x18-off-grid-cabin-plans-tiny-house-with-loft-diy-small-blueprint"
@@ -1248,6 +1266,7 @@
       "favorites": 1,
       "digital": false,
       "created": 1789824372,
+      "video": "https://v.etsystatic.com/e/videos/2090/bed2041e-a79f-4911-87ef-1aca7980e2ef/vid_v1.mp4",
       "price_orig": 380000.0,
       "currency_orig": "IDR",
       "slug": "6x12-office-shed-plans-backyard-studio-blueprint-diy-lean-to"
@@ -1286,6 +1305,7 @@
       "favorites": 2,
       "digital": false,
       "created": 1789823951,
+      "video": "https://v.etsystatic.com/e/videos/be46/d18b6c3d-d841-462f-8f2d-bdc663d14f38/vid_v1.mp4",
       "price_orig": 380000.0,
       "currency_orig": "IDR",
       "slug": "6x12-office-shed-plans-backyard-studio-blueprint-modern-garden-room"
@@ -1330,6 +1350,7 @@
       "favorites": 44,
       "digital": false,
       "created": 1781971757,
+      "video": "https://v.etsystatic.com/e/videos/5aba/93bb24d9-6cfc-44ba-9aaf-56b475e585f7/vid_v1.mp4",
       "price_orig": 505000.0,
       "currency_orig": "IDR",
       "slug": "12x18-off-grid-cabin-plans-tiny-house-with-loft-diy-small-blueprint-2"
@@ -1632,6 +1653,7 @@
       "favorites": 7,
       "digital": false,
       "created": 1780388897,
+      "video": "https://v.etsystatic.com/e/videos/21d2/12339473-f335-418c-97b5-704925579c0a/vid_v1.mp4",
       "price_orig": 380000.0,
       "currency_orig": "IDR",
       "slug": "14x40-off-grid-cabin-plans-diy-tiny-home-560-sqft-small-cottage"
@@ -1717,6 +1739,7 @@
       "favorites": 24,
       "digital": false,
       "created": 1778142262,
+      "video": "https://v.etsystatic.com/e/videos/5b9e/8e5647ab-4355-4d76-a648-e51e5916f023/vid_v1.mp4",
       "price_orig": 480000.0,
       "currency_orig": "IDR",
       "slug": "12x16-modern-cabin-plans-tiny-house-blueprint-off-grid-loft-design"
@@ -1801,6 +1824,7 @@
       "favorites": 6,
       "digital": false,
       "created": 1776947232,
+      "video": "https://v.etsystatic.com/e/videos/7a1e/308bcc1c-2644-46b1-982d-9ffef6a3a834/vid_v1.mp4",
       "price_orig": 380000.0,
       "currency_orig": "IDR",
       "slug": "8x10-cabin-plans-modern-a-frame-tiny-diy-build-blueprint"
