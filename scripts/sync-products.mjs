@@ -88,7 +88,7 @@ async function fetchEtsy() {
     tags: l.tags || [],
     category: sections[l.shop_section_id] || "Other",
     favorites: l.num_favorers || 0,
-    digital: l.type === "download",
+    digital: ["download", "both"].includes(l.listing_type || l.type),
     created: l.original_creation_timestamp || l.created_timestamp || 0,
   }));
 }

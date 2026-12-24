@@ -12,7 +12,8 @@ const ICO = { plan: '<svg class="ico" viewBox="0 0 24 24"><path d="M4 20V4l16 16
 const img = (p, cls = "") => p.images?.[0] ? `<img src="${esc(p.images[0])}" alt="${esc(p.title)}" loading="lazy" class="${cls}">` : `<div class="ph">${ICO.plan}</div>`;
 
 async function load() {
-  $("#grid").innerHTML = Array(8).fill('<div class="skeleton"></div>').join("");
+  // index.html already holds every product as plain links (written by AuTuMN HQ for search engines): keep them until the data is in
+  if (!$("#grid .card")) $("#grid").innerHTML = Array(8).fill('<div class="skeleton"></div>').join("");
   try {
     const res = await fetch("data/products.json", { cache: "no-store" });
     const data = await res.json();
@@ -20,6 +21,7 @@ async function load() {
     state.shop = data.shop && typeof data.shop === "object" ? data.shop : null;
     state.reviews = data.reviews || [];
   } catch (e) {
+    if ($("#grid .card")) return; // the plain links still work
     $("#grid").innerHTML = "";
     $("#empty").textContent = "Could not load products.";
     $("#empty").hidden = false;
@@ -79,6 +81,8 @@ function marqueeRow(items, render, { reverse = false, min = 6, secs = 7 } = {}) 
   const html = set.map(render).join("");
   return `<div class="marquee-row ${reverse ? "reverse" : ""}" style="--dur:${set.length * secs}s"><div class="marquee-track">${html}<div class="marquee-dup" aria-hidden="true">${html}</div></div></div>`;
 }
+// same address as slugify() in AuTuMN HQ
+const catSlug = (c) => c.normalize("NFKD").replace(/[^\x00-\x7f]/g, "").toLowerCase().replace(/\(.*?\)/g, " ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const shortText = (t, n) => (t.length > n ? t.slice(0, n - 1).trim() + "…" : t);
 const tickerItem = (r) =>
   `<div class="tick"><span class="stars">${"★".repeat(r.rating)}</span><span>“${esc(shortText(r.text, 90))}”</span>${r.product ? `<em data-open="${esc(r.listing_id)}">${esc(r.product)}</em>` : ""}</div>`;
@@ -109,11 +113,11 @@ function renderProof() {
     $("#heroRating").hidden = false;
   }
 
-  // Category tiles
+  // Category tiles: real links to the category pages (a normal click filters the grid below instead)
   const tiles = [...cats].map((c) => {
     const list = state.products.filter((p) => p.category === c);
     const cover = list.find((p) => p.images?.length);
-    return `<button class="cat-tile" data-cat-tile="${esc(c)}">${cover ? `<img src="${esc(cover.images[0])}" alt="" loading="lazy">` : ""}<span><b>${esc(c)}</b><small>${list.length} ${list.length === 1 ? "item" : "items"}</small></span></button>`;
+    return `<a class="cat-tile" href="shop/${catSlug(c)}/" data-cat-tile="${esc(c)}">${cover ? `<img src="${esc(cover.images[0])}" alt="${esc(c)}" loading="lazy">` : ""}<span><b>${esc(c)}</b><small>${list.length} ${list.length === 1 ? "item" : "items"}</small></span></a>`;
   });
   $("#catTiles").innerHTML = tiles.join("");
   $("#cats-wrap").hidden = cats.size < 2;
@@ -385,7 +389,8 @@ document.addEventListener("click", async (e) => {
   if (t.closest("[data-close-cart]")) { $("#drawer").hidden = true; return; }
   if (t.closest("#cartBtn")) { $("#drawer").hidden = false; return; }
   const ct = t.closest("[data-cat-tile]");
-  if (ct) { state.category = ct.dataset.catTile; renderCategories(); render(); $("#shop").scrollIntoView({ behavior: "smooth" }); return; }
+  if (ct && (e.ctrlKey || e.metaKey || e.shiftKey)) return; // open the category page in a new tab
+  if (ct) { e.preventDefault(); state.category = ct.dataset.catTile; renderCategories(); render(); $("#shop").scrollIntoView({ behavior: "smooth" }); return; }
   const tile = t.closest("[data-open]");
   if (tile) { $("#favDrawer").hidden = true; return openProduct(tile.dataset.open); }
   if (t.closest("a[href]")) return; // real links (e.g. the product page) just navigate
