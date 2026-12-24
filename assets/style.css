@@ -435,3 +435,8 @@ h1,h2,h3{letter-spacing:-.02em}
 .card-title a{color:inherit}.card-title a:hover{color:var(--brand)}
 .full-link{display:inline-block;margin:14px 0 2px;font-weight:600;color:var(--brand)}.full-link:hover{text-decoration:underline}
 
+/* running Etsy sale: price now, normal price, percentage */
+.sale s{font-weight:500;font-size:.72em;color:var(--muted);margin-left:4px}
+.sale i{display:inline-block;font:700 11px/1 Inter,sans-serif;color:#17692f;background:#e5f5ea;padding:5px 8px;border-radius:999px;vertical-align:middle;white-space:nowrap;margin-left:2px}
+.sale-note{color:var(--muted);font-size:.85rem;margin:-4px 0 10px}
+.buy-group .btn{flex:1 1 auto;min-width:max-content} /* two buttons with prices: wrap instead of overflowing */

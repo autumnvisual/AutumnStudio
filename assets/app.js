@@ -8,6 +8,9 @@ const state = { products: [], reviews: [], category: "All", q: "", sort: "newest
 
 const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const money = (v, cur = "USD") => new Intl.NumberFormat("en-US", { style: "currency", currency: cur }).format(v);
+// price = what the buyer pays now; price_full/sale_pct/sale_end come from a running Etsy sale
+const priceHtml = (p) => p.price_full ? `<b class="sale">${money(p.price, p.currency)} <s>${money(p.price_full, p.currency)}</s> <i>${p.sale_pct}% off</i></b>` : money(p.price, p.currency);
+const endSale = (p) => { if (p.sale_end && Date.now() / 1e3 > p.sale_end) { p.price = p.price_full; delete p.price_full; delete p.sale_pct; delete p.sale_end; } return p; };
 const ICO = { plan: '<svg class="ico" viewBox="0 0 24 24"><path d="M4 20V4l16 16z"/><path d="M8 16v-4.5l4.5 4.5z"/></svg>', dl: '<svg class="ico" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5"/><path d="M4 16v4h16v-4"/></svg>', lock: '<svg class="ico" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>', mail: '<svg class="ico" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>' };
 const img = (p, cls = "") => p.images?.[0] ? `<img src="${esc(p.images[0])}" alt="${esc(p.title)}" loading="lazy" class="${cls}">` : `<div class="ph">${ICO.plan}</div>`;
 
@@ -17,7 +20,7 @@ async function load() {
   try {
     const res = await fetch("data/products.json", { cache: "no-store" });
     const data = await res.json();
-    state.products = data.products || [];
+    state.products = (data.products || []).map(endSale); // a sale that ended since the last sync is over here too
     state.shop = data.shop && typeof data.shop === "object" ? data.shop : null;
     state.reviews = data.reviews || [];
   } catch (e) {
@@ -159,7 +162,7 @@ function cardHtml(p) {
         <div class="card-cat">${esc(p.category || "")}</div>
         <div class="card-title">${p.slug ? `<a href="p/${esc(p.slug)}/">${esc(p.title)}</a>` : esc(p.title)}</div>
         <div class="card-meta">
-          <div><div class="price">${money(p.price, p.currency)}</div>${p.favorites ? `<div class="fav">${compact(p.favorites)} favorites</div>` : ""}</div>
+          <div><div class="price">${priceHtml(p)}</div>${p.favorites ? `<div class="fav">${compact(p.favorites)} favorites</div>` : ""}</div>
           <button class="add" data-add="${p.id}" aria-label="Add to cart" title="Add to cart">${CART_PLUS}</button>
         </div>
       </div>
@@ -185,7 +188,8 @@ function openProduct(id) {
       <span class="crumb">Shop / <b>${esc(p.category || "Autumn Studio")}</b></span>
       <h2>${esc(p.title)}</h2>
       ${prodReviews.length ? `<div class="mini-rating"><span class="stars">${stars(avg)}</span> ${avg.toFixed(1)} · ${prodReviews.length} review${prodReviews.length > 1 ? "s" : ""}</div>` : ""}
-      <div class="price">${money(p.price, p.currency)}</div>
+      <div class="price">${priceHtml(p)}</div>
+      ${p.sale_end ? `<div class="sale-note">Sale on Etsy ends ${new Date(p.sale_end * 1000).toLocaleDateString("en-US", { month: "long", day: "numeric", timeZone: "UTC" })}</div>` : ""}
       <ul class="checks small-checks">
         ${p.digital !== false ? "<li>Digital file — instant download</li>" : ""}
         <li>Files & formats listed in the description</li>
@@ -223,14 +227,15 @@ function closeModal() { $("#modal").hidden = true; document.body.style.overflow 
 //  - on both         -> two buttons, one per store
 function checkoutLinks(p) {
   const out = [];
-  if (p.url) out.push({ store: "Etsy", href: p.url });
-  if (p.gumroad) out.push({ store: "Gumroad", href: p.gumroad });
+  if (p.url) out.push({ store: "Etsy", href: p.url, price: p.price });
+  if (p.gumroad) out.push({ store: "Gumroad", href: p.gumroad, price: p.gumroad_price });
+  if (out.length < 2 || !p.gumroad_price || p.gumroad_price === p.price) out.forEach((l) => delete l.price); // same price: no need to repeat it
   return out;
 }
 function checkoutButtons(p) {
   const links = checkoutLinks(p);
   return `<div class="buy-group">${links.length > 1 ? '<span class="buy-label">Buy from:</span>' : ""}${links.map((l, i) =>
-    `<a class="btn ${i ? "btn-outline" : "btn-primary"} buy-${l.store.toLowerCase()}" href="${esc(l.href)}" target="_blank" rel="noopener">Buy on ${l.store} ↗</a>`).join("")}</div>`;
+    `<a class="btn ${i ? "btn-outline" : "btn-primary"} buy-${l.store.toLowerCase()}" href="${esc(l.href)}" target="_blank" rel="noopener">Buy on ${l.store}${l.price ? " · " + money(l.price, p.currency) : ""} ↗</a>`).join("")}</div>`;
 }
 
 const bump = (sel) => $(sel).animate([{ transform: "scale(1)" }, { transform: "scale(1.2)" }, { transform: "scale(1)" }], 300);
