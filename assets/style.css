@@ -440,3 +440,33 @@ h1,h2,h3{letter-spacing:-.02em}
 .sale i{display:inline-block;font:700 11px/1 Inter,sans-serif;color:#17692f;background:#e5f5ea;padding:5px 8px;border-radius:999px;vertical-align:middle;white-space:nowrap;margin-left:2px}
 .sale-note{color:var(--muted);font-size:.85rem;margin:-4px 0 10px}
 .buy-group .btn{flex:1 1 auto;min-width:max-content} /* two buttons with prices: wrap instead of overflowing */
+
+/* ---------- Filters, specs, sample pages, guides (2026-12-26) ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:10px}
+.filters select{padding:9px 14px;border-radius:10px;border:1px solid var(--line);font:inherit;background:#fff;max-width:100%}
+.card-spec{font-size:.8rem;color:var(--muted)}
+.card-spec:empty{display:none}
+.add{flex-shrink:0}
+#moreWrap{margin:-20px 0 0}
+.inside-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.inside-grid img{width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#fff;transition:.25s}
+.inside-grid:hover img{border-color:var(--brand)}
+#guides-wrap:has(.gd-grid:empty){display:none}
+#guides-wrap{margin-top:20px}
+.gd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:22px}
+.gd-card{display:grid;gap:8px;align-content:start;border:1px solid var(--line);border-radius:14px;padding:22px;background:#fff;transition:.25s}
+.gd-card:hover{border-color:var(--brand);transform:translateY(-3px)}
+.gd-card b{font:700 1.02rem/1.35 Montserrat,sans-serif}
+.gd-card span{color:var(--muted);font-size:.9rem}
+@media (min-width:761px){.footer-grid:has(>:nth-child(4)){grid-template-columns:2fr 1fr 1fr 1fr}}
+.faq details p a{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:760px){
+  .toolbar{align-items:stretch;flex-direction:column;flex-wrap:nowrap}
+  .toolbar>*,.filters select{min-width:0;width:100%}
+  .toolbar .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+  .toolbar .chip{white-space:nowrap}
+  .filters{display:grid;grid-template-columns:1fr 1fr}
+  .filters #sort{grid-column:1/-1}
+  .inside-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82%;overflow-x:auto}
+  .card-body{padding:12px 12px 14px}
+}

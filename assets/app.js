@@ -4,13 +4,15 @@ import { auth, authError } from "./auth.js";
 
 const $ = (s) => document.querySelector(s);
 // Cart & favorites belong to the signed-in account (stored in Firestore).
-const state = { products: [], reviews: [], category: "All", q: "", sort: "newest", cart: [], favs: [], pending: null };
+const state = { products: [], reviews: [], category: "All", q: "", sort: "newest", area: "", beds: "", limit: 12, cart: [], favs: [], pending: null };
 
 const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const money = (v, cur = "USD") => new Intl.NumberFormat("en-US", { style: "currency", currency: cur }).format(v);
 // price = what the buyer pays now; price_full/sale_pct/sale_end come from a running Etsy sale
 const priceHtml = (p) => p.price_full ? `<b class="sale">${money(p.price, p.currency)} <s>${money(p.price_full, p.currency)}</s> <i>${p.sale_pct}% off</i></b>` : money(p.price, p.currency);
 const endSale = (p) => { if (p.sale_end && Date.now() / 1e3 > p.sale_end) { p.price = p.price_full; delete p.price_full; delete p.sale_pct; delete p.sale_end; } return p; };
+// floor area and rooms, read from the listing by AuTuMN HQ
+const specList = (p) => { const s = p.specs || {}; return [s.size && s.size.replace("x", "×") + " ft", s.sqft && s.sqft.toLocaleString("en-US") + " sq ft", s.beds && s.beds + " bed", s.loft && "Loft", s.baths && s.baths + " bath"].filter(Boolean); };
 const ICO = { plan: '<svg class="ico" viewBox="0 0 24 24"><path d="M4 20V4l16 16z"/><path d="M8 16v-4.5l4.5 4.5z"/></svg>', dl: '<svg class="ico" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5"/><path d="M4 16v4h16v-4"/></svg>', lock: '<svg class="ico" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>', mail: '<svg class="ico" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>' };
 const img = (p, cls = "") => p.images?.[0] ? `<img src="${esc(p.images[0])}" alt="${esc(p.title)}" loading="lazy" class="${cls}">` : `<div class="ph">${ICO.plan}</div>`;
 
@@ -46,11 +48,22 @@ function renderCategories() {
   $("#categories").innerHTML = cats.map((c) => `<button class="chip ${c === state.category ? "active" : ""}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
 }
 
+function fits(s) {
+  if (state.area) {
+    const [lo, hi] = state.area.split("-").map(Number);
+    if (!s.sqft || s.sqft < lo || s.sqft > hi) return false;
+  }
+  if (state.beds === "loft") return !!s.loft;
+  if (state.beds === "3") return s.beds >= 3;
+  return !state.beds || s.beds === Number(state.beds);
+}
+
 function filtered() {
   const q = state.q.toLowerCase();
   let list = state.products.filter((p) =>
     (state.category === "All" || p.category === state.category) &&
-    (!q || p.title.toLowerCase().includes(q) || (p.tags || []).some((t) => t.toLowerCase().includes(q))));
+    (!q || p.title.toLowerCase().includes(q) || (p.tags || []).some((t) => t.toLowerCase().includes(q))) &&
+    fits(p.specs || {}));
   const s = {
     "price-asc": (a, b) => a.price - b.price,
     "price-desc": (a, b) => b.price - a.price,
@@ -60,11 +73,19 @@ function filtered() {
   return list.sort(s);
 }
 
-function render() {
+// more = true keeps the number of visible cards; every other change starts again with the first 12
+function render(more) {
+  if (more !== true) state.limit = 12;
   const list = filtered();
   $("#resultInfo").textContent = `${list.length} ${list.length === 1 ? "product" : "products"}`;
   $("#empty").hidden = list.length > 0;
+  $("#empty").innerHTML = 'No plans match. <button class="link-btn" type="button" data-clear>Clear search and filters</button>';
   $("#grid").innerHTML = list.map(cardHtml).join("");
+  // cards after the limit stay in the page (hidden), so every product keeps its link
+  [...$("#grid").children].forEach((c, i) => { c.hidden = i >= state.limit; });
+  const left = list.length - state.limit;
+  $("#moreWrap").hidden = left <= 0;
+  $("#more").textContent = `Show more plans (${left} left)`;
 }
 
 function renderFeatured() {
@@ -157,10 +178,11 @@ const heartBtn = (p, cls = "heart") =>
 function cardHtml(p) {
   return `
     <article class="card" data-id="${p.id}">
-      <div class="thumb">${img(p)}${(p.favorites || 0) >= 50 ? '<span class="badge hot">Bestseller</span>' : p.digital ? '<span class="badge">Digital</span>' : ""}<span class="quick">Quick view</span>${heartBtn(p)}</div>
+      <div class="thumb">${img(p)}${(p.favorites || 0) >= 50 ? '<span class="badge hot">Bestseller</span>' : ""}<span class="quick">Quick view</span>${heartBtn(p)}</div>
       <div class="card-body">
         <div class="card-cat">${esc(p.category || "")}</div>
         <div class="card-title">${p.slug ? `<a href="p/${esc(p.slug)}/">${esc(p.title)}</a>` : esc(p.title)}</div>
+        <div class="card-spec">${esc(specList(p).join(" · "))}</div>
         <div class="card-meta">
           <div><div class="price">${priceHtml(p)}</div>${p.favorites ? `<div class="fav">${compact(p.favorites)} favorites</div>` : ""}</div>
           <button class="add" data-add="${p.id}" aria-label="Add to cart" title="Add to cart">${CART_PLUS}</button>
@@ -192,12 +214,14 @@ function openProduct(id) {
       ${p.sale_end ? `<div class="sale-note">Sale on Etsy ends ${new Date(p.sale_end * 1000).toLocaleDateString("en-US", { month: "long", day: "numeric", timeZone: "UTC" })}</div>` : ""}
       <ul class="checks small-checks">
         ${p.digital !== false ? "<li>Digital file — instant download</li>" : ""}
-        <li>Files & formats listed in the description</li>
+        ${specList(p).length ? `<li>${esc(specList(p).join(" · "))}</li>` : ""}
+        ${(p.files || []).map((f) => `<li>${esc(f.kind)}${f.pages ? ` · ${f.pages} pages` : ""}</li>`).join("") || "<li>Files & formats listed in the description</li>"}
         <li>Support from the designer</li>
       </ul>
       <div class="desc">${esc(p.description || "")}</div>
       ${p.tags?.length ? `<div class="tags">${p.tags.slice(0, 10).map((t) => `<span>${esc(t)}</span>`).join("")}</div>` : ""}
       ${checkoutButtons(p)}
+      ${p.store ? `<div class="sale-note">Sold by our shop ${esc(p.store)}</div>` : ""}
       ${p.slug ? `<a class="full-link" href="p/${esc(p.slug)}/">View full details & all photos →</a>` : ""}
       <div class="actions">
         <button class="btn btn-ghost icon-btn" data-add="${p.id}" aria-label="Add to cart" title="Add to cart">${CART_PLUS}</button>
@@ -387,6 +411,12 @@ document.addEventListener("click", async (e) => {
   if (add) { e.stopPropagation(); addToCart(add.dataset.add); return; }
   const rm = t.closest("[data-remove]");
   if (rm) { state.cart = state.cart.filter((x) => x !== rm.dataset.remove); saveCart(); return; }
+  if (t.closest("#more")) { state.limit += 12; render(true); return; }
+  if (t.closest("[data-clear]")) {
+    Object.assign(state, { category: "All", q: "", area: "", beds: "" });
+    $("#search").value = $("#fArea").value = $("#fBeds").value = "";
+    renderCategories(); render(); return;
+  }
   const chip = t.closest("[data-cat]");
   if (chip) { state.category = chip.dataset.cat; renderCategories(); render(); return; }
   if (t.matches("[data-src]")) { $("#mainImg").src = t.dataset.src; document.querySelectorAll(".thumbs img").forEach((i) => i.classList.toggle("on", i === t)); return; }
@@ -418,5 +448,7 @@ if ("IntersectionObserver" in window) {
   document.querySelectorAll("section:not(.hero), .cta-banner").forEach((el) => { el.classList.add("reveal"); io.observe(el); });
 }
 $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+$("#fArea").addEventListener("change", (e) => { state.area = e.target.value; render(); });
+$("#fBeds").addEventListener("change", (e) => { state.beds = e.target.value; render(); });
 
 load();
