@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T16:27:21Z",
+  "updated_at": "2026-12-25T18:31:23Z",
   "shop": {
-    "sales": 195,
-    "rating": 4.89,
-    "reviews": 21,
+    "sales": 209,
+    "rating": 4.9,
+    "reviews": 24,
     "since": 2025
   },
   "reviews": [
@@ -16,10 +16,24 @@
     },
     {
       "rating": 5,
+      "text": "Great set of blue prints",
+      "date": 1794509465,
+      "listing_id": "4479147044",
+      "product": "12x24 Off Grid Cabin Plan, Tiny House Loft, Starter Home Design (Digital Download)"
+    },
+    {
+      "rating": 5,
       "text": "Great item!  Very detailed as described.  Thank you.",
       "date": 1792452254,
       "listing_id": "4515035906",
       "product": "12x32 Off Grid Cabin Plans, Tiny Home Blueprint, DIY Small Cottage (PDF Download)"
+    },
+    {
+      "rating": 5,
+      "text": "Was able to get the files easily. Would like an estimate cost to build.",
+      "date": 1790211162,
+      "listing_id": "4479147044",
+      "product": "12x24 Off Grid Cabin Plan, Tiny House Loft, Starter Home Design (Digital Download)"
     },
     {
       "rating": 5,
@@ -34,6 +48,13 @@
       "date": 1786638936,
       "listing_id": "4497746909",
       "product": null
+    },
+    {
+      "rating": 5,
+      "text": "good design and beginner friendly, good plan so far",
+      "date": 1786517905,
+      "listing_id": "4493434377",
+      "product": "DIY Mud Kitchen Plans for Kids | Wooden Backyard Sensory Table Build (PDF Download)"
     },
     {
       "rating": 5,
@@ -76,13 +97,6 @@
       "date": 1781146358,
       "listing_id": "4500792230",
       "product": "12x16 Modern Cabin Plans, Tiny House Blueprint, Off-Grid Loft Design (PDF Download)"
-    },
-    {
-      "rating": 5,
-      "text": "A good start to beginners build",
-      "date": 1777947199,
-      "listing_id": "4492888284",
-      "product": "16x24 A Frame House, Loft Cabin Plans, Modern Tiny Home Blueprint (PDF Download)"
     },
     {
       "rating": 5,
@@ -143,49 +157,6 @@
   ],
   "products": [
     {
-      "id": "4493432107",
-      "title": "8x10 Cabin Plans, Modern A-Frame Tiny DIY Build Blueprint (PDF Download)",
-      "description": "Create a stylish and functional small cabin with these professionally designed 8x10 Cabin Plans Blueprint. Perfect for a backyard retreat, Shed off-grid getaway, tiny studio, guest house, or weekend escape, this compact modern cabin combines simplicity with beautiful architectural design.\n\nDesigned for DIY builders, these digital PDF plans include clear layouts, dimensions, framing details, and construction drawings to help make your project easier and more efficient.\n\nWhether you’re building a cozy tiny cabin, backyard office, glamping pod, or minimalist retreat, this modern A-frame design offers a timeless look with practical use of space.\n\nWHAT’S INCLUDED\nDetailed PDF Building Plans\nFloor Plan Layout\nElevations\nFraming Details\nRoof Construction Plans\nDoor & Window Placement\nMaterial List\nFoundation Information\nEasy-to-follow Dimensions\n\nPERFECT FOR\nTiny Cabin\nBackyard Retreat\nGuest House\nOff-Grid Cabin\nGlamping Cabin\nDIY Vacation Cabin\nHunting Cabin\nGarden Studio\nAirbnb Cabin\n\nFEATURES\nCompact 8x10 footprint\nModern A-frame architecture\nLarge front window design\nEfficient interior layout\nBeginner-friendly DIY structure\nInstant digital download\n\nIMPORTANT INFORMATION\nDigital PDF download only\nNo physical product will be shipped\nBuyers are responsible for checking local building codes and permit requirements before construction",
-      "price": 17.25,
-      "currency": "USD",
-      "url": "https://www.etsy.com/listing/4493432107/8x10-a-frame-cabin-plans-modern-tiny-diy",
-      "images": [
-        "https://i.etsystatic.com/51727685/r/il/647ad5/8243287342/il_570xN.8243287342_8bxl.jpg",
-        "https://i.etsystatic.com/51727685/r/il/55072b/8006701782/il_570xN.8006701782_blh8.jpg",
-        "https://i.etsystatic.com/51727685/r/il/f61d36/8006702040/il_570xN.8006702040_cpaw.jpg",
-        "https://i.etsystatic.com/51727685/r/il/a3e242/8006702634/il_570xN.8006702634_buzt.jpg",
-        "https://i.etsystatic.com/51727685/r/il/814c36/8054619131/il_570xN.8054619131_hugx.jpg",
-        "https://i.etsystatic.com/51727685/r/il/632924/8054619283/il_570xN.8054619283_4zrx.jpg",
-        "https://i.etsystatic.com/51727685/r/il/92b9ee/8054618377/il_570xN.8054618377_1anf.jpg",
-        "https://i.etsystatic.com/51727685/r/il/719b22/8006703120/il_570xN.8006703120_jn54.jpg",
-        "https://i.etsystatic.com/51727685/r/il/93964b/8054618073/il_570xN.8054618073_2ak9.jpg"
-      ],
-      "tags": [
-        "8x10 cabin plans",
-        "modern cabin plans",
-        "backyard cabin shed",
-        "tiny house plans",
-        "guest house plans",
-        "glamping cabin diy",
-        "cabin pdf plans",
-        "weekend cabin plans",
-        "beginner cabin plan",
-        "small cabin",
-        "off grid cabin plan",
-        "a frame cabin plans",
-        "tiny house blueprint"
-      ],
-      "category": "Cabin House Plans",
-      "favorites": 6,
-      "digital": true,
-      "created": 1776947232,
-      "price_full": 21.57,
-      "sale_pct": 20,
-      "sale_end": 1798736399,
-      "video": "https://v.etsystatic.com/e/videos/7a1e/308bcc1c-2644-46b1-982d-9ffef6a3a834/vid_v1.mp4",
-      "slug": "8x10-cabin-plans-modern-a-frame-tiny-diy-build-blueprint"
-    },
-    {
       "id": "4647495288",
       "title": "8x8 Sauna Plans | Glass Front Sauna, DIY Project, Imperial & Metric",
       "description": "8x8 outdoor sauna plans - build your own outdoor sauna with this complete, step-by-step DIY plan set (142 pages + 31 construction drawing sheets). Instant digital download - open it on any screen or print it.\n\nLooking for glass front sauna or diy project? This download keeps the whole build clear and organized. DIY builders who searched for build your own sauna or sauna instructions find it all in one place. Many buyers search for sauna building guide and sauna blueprint; this set covers both, from the first layout to the final detail. Weekend makers who look for diy sauna guide and modern sauna pdf get every size and every part listed. Whether you call your project backyard spa or building plans, the plan walks you through it step by step. It is also a solid choice if you are searching for 3 person sauna.\n\nThese outdoor sauna plans take you from the empty site to the first steam: every board is listed, cut and numbered, every step is illustrated in 3D, and every connection is drawn like a professional architect's detail. Clear instructions and a complete material list - most of it standard lumber from the home center, with the special items (heater, tempered glass, sauna paneling) named with their sizes.\n\n★ WHY BUYERS CHOOSE THESE PLANS\n• Permit documentation package - most competing plans don't include this\n• Step-by-step guide: 26 illustrated build steps - few competing plans include this\n• Electrical plan + heater sizing - most competing plans don't include this\n• Ventilation calculation - most competing plans don't include this\n• Construction drawings: 31 construction drawing sheets\n• Beginner friendly\n\n★ WHAT YOU GET\n• Step-by-step build guide: 26 illustrated steps from the concrete slab to the finished sauna\n• Shopping list, material specification, fastener schedule\n• Cut list with cutting diagrams (every board numbered)\n• Construction drawings: plans, elevations, sections, framing and connection details\n• Heater sizing (11 kW), electrical plan and ventilation calculation\n• Design & code checklist and a permit documentation package\n• The complete plan set in METRIC too (Metric Plan PDF + Metric Documents PDF, millimetres)\n• Source files ZIP: photo-real renderings, 3D model (SketchUp DAE, GLB, OBJ, STL) and editable XLSX lists\n\n★ DETAILS\n• Footprint 8'x8' · seats 3 people · Lean-To · glass front\n• Imperial (feet / inches) AND metric (millimetres) plan sets · ISO A4 landscape, prints well on US Letter\n\n★ THE BUILD, STEP BY STEP\n1. Foundation: Slab, Drain & Anchor Bolts\n2. Assemble Front Wall Frame (W1)\n3. Assemble Back Wall Frame (W2)\n4. Assemble Left Wall Frame (W3)\n5. Assemble Right Wall Frame (W4)\n6. Raise, Connect & Anchor the Walls\n7. Ceiling Joists & Ceiling Deck (C1)\n8. Roof Framing (R1)\n9. Roof Sheathing & Metal Roofing Installation\n10. Wall Sheathing, House Wrap & Flashing\n11. Door Frame & Door\n12. Window Frames & Glass\n13. Exterior Siding & Trim\n14. Electrical Rough-In\n15. Insulation\n16. Vapor Barrier (Sauna Foil)\n17. Furring Strips\n18. Ceiling Paneling\n19. Wall Paneling\n20. Vents & Ventilation\n21. Interior Trim\n22. Floor Waterproofing, Finish & Duckboard\n23. Benches\n24. Bench Lighting\n25. Heater, Sensor, Fence & Accessories\n26. Commissioning & Handover\n\n★ SKILL & TOOLS\n• Skill level: moderate - for a DIYer who has worked with framing lumber before\n• Basic tools: circular saw, drill/driver, level, square, tape measure (full tool list included)\n• Planned build time: about 21 work days with a helper (schedule included)\n• The electrical connection is made by a licensed electrician\n\n★ FREQUENTLY ASKED\n• Can I change the size? The plan is drawn and checked for this exact size; another size needs its own plan.\n• Is the heater included? No - the plan sizes the heater and shows the wiring and clearances.\n• Metric? Yes - you get the plans twice: imperial (feet / inches) and metric (millimetres, lumber by actual size such as 38x89). Cost estimator prices are in USD.\n\n★ HOW IT WORKS\n1. Purchase → 2. Download the files instantly → 3. Print or open on a tablet → 4. Start building\n\n★ PLEASE NOTE\n• This is a digital product - no physical item will be shipped.\n• Check the plans against your local building codes before you build; electrical work by a licensed electrician.\n• Because of the digital nature, downloads are non-refundable - message us with any question, we answer quickly.",
@@ -234,7 +205,42 @@
       "video": "https://v.etsystatic.com/e/videos/d773/43a3134e-3a02-449c-b21f-0c91dde610ea/vid_v1.mp4",
       "gumroad": "https://autumnvisual.gumroad.com/l/rqlebk",
       "gumroad_price": 22.5,
-      "slug": "8x8-sauna-plans-glass-front-sauna-diy-project-imperial-metric"
+      "files": [
+        {
+          "name": "1_8ftx8ft_Sauna_Plan.pdf",
+          "kind": "PDF",
+          "size": "19.07 MB",
+          "pages": 142
+        },
+        {
+          "name": "2_8ftx8ft_Sauna_Documents.pdf",
+          "kind": "PDF",
+          "size": "6.82 MB",
+          "pages": 44
+        },
+        {
+          "name": "3_2.4mx2.4m_Sauna_Metric_Plan.pdf",
+          "kind": "PDF",
+          "size": "18.2 MB",
+          "pages": 144
+        },
+        {
+          "name": "4_2.4mx2.4m_Sauna_Metric_Documents.pdf",
+          "kind": "PDF",
+          "size": "6.57 MB",
+          "pages": 45
+        },
+        {
+          "name": "5_8ftx8ft_Sauna_Source_Files.zip",
+          "kind": "Source files (ZIP)",
+          "size": "2.7 MB"
+        }
+      ],
+      "slug": "8x8-sauna-plans-glass-front-sauna-diy-project-imperial-metric",
+      "specs": {
+        "size": "8x8",
+        "sqft": 64
+      }
     },
     {
       "id": "4500792230",
@@ -280,7 +286,36 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/5b9e/8e5647ab-4355-4d76-a648-e51e5916f023/vid_v1.mp4",
-      "slug": "12x16-modern-cabin-plans-tiny-house-blueprint-off-grid-loft-design"
+      "files": [
+        {
+          "name": "ConstructionView.pdf",
+          "kind": "PDF",
+          "size": "1.6 MB",
+          "pages": 6
+        },
+        {
+          "name": "12x16Cabin.pdf",
+          "kind": "PDF",
+          "size": "6.71 MB",
+          "pages": 28
+        },
+        {
+          "name": "ThoreauCabin.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "7.41 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "12.63 MB"
+        }
+      ],
+      "slug": "12x16-modern-cabin-plans-tiny-house-blueprint-off-grid-loft-design",
+      "specs": {
+        "size": "12x16",
+        "sqft": 192,
+        "loft": true
+      }
     },
     {
       "id": "4529368143",
@@ -325,7 +360,31 @@
       "price_full": 23.84,
       "sale_pct": 20,
       "sale_end": 1798736399,
-      "slug": "24x32-modern-farmhouse-plans-2-story-2-bedroom-home-tiny-970-sqft"
+      "files": [
+        {
+          "name": "24x32Farmhouse.pdf",
+          "kind": "PDF",
+          "size": "10.73 MB",
+          "pages": 23
+        },
+        {
+          "name": "24x32Farmhouse.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "1.84 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "12.6 MB"
+        }
+      ],
+      "slug": "24x32-modern-farmhouse-plans-2-story-2-bedroom-home-tiny-970-sqft",
+      "specs": {
+        "size": "24x32",
+        "sqft": 970,
+        "beds": 2,
+        "baths": 1
+      }
     },
     {
       "id": "4514692917",
@@ -371,7 +430,26 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/c/video/upload/ac_none,du_15,q_auto:good/yl6mozobfk5h8allergo.mp4",
-      "slug": "14x40-modern-tiny-house-plans-2-bedroom-off-grid-cabin-blueprint"
+      "files": [
+        {
+          "name": "LayoutTinyHouse14x40.pdf",
+          "kind": "PDF",
+          "size": "15.8 MB",
+          "pages": 58
+        },
+        {
+          "name": "14x40TinyHouseONLY.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "9.31 MB"
+        }
+      ],
+      "slug": "14x40-modern-tiny-house-plans-2-bedroom-off-grid-cabin-blueprint",
+      "specs": {
+        "size": "14x40",
+        "sqft": 560,
+        "beds": 2,
+        "baths": 1
+      }
     },
     {
       "id": "4515035906",
@@ -416,7 +494,31 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/79bb/34457801-d826-4d21-9ae8-5a788a0c9fba/vid_v1.mp4",
-      "slug": "12x32-off-grid-cabin-plans-tiny-home-blueprint-diy-small-cottage"
+      "files": [
+        {
+          "name": "12x32CABIN.pdf",
+          "kind": "PDF",
+          "size": "9.41 MB",
+          "pages": 23
+        },
+        {
+          "name": "12x32CABIN.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "2.44 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "12.38 MB"
+        }
+      ],
+      "slug": "12x32-off-grid-cabin-plans-tiny-home-blueprint-diy-small-cottage",
+      "specs": {
+        "size": "12x32",
+        "sqft": 384,
+        "beds": 1,
+        "baths": 1
+      }
     },
     {
       "id": "4582836986",
@@ -456,7 +558,19 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/2284/57f56b89-b720-4542-b1b1-b020b472ad5c/vid_v1.mp4",
-      "slug": "8x14-shed-plans-garden-office-shed-woodworking-project-pdf-download"
+      "files": [
+        {
+          "name": "8x14_StudioShed_FULL_FINAL.pdf",
+          "kind": "PDF",
+          "size": "8.02 MB",
+          "pages": 68
+        }
+      ],
+      "slug": "8x14-shed-plans-garden-office-shed-woodworking-project-pdf-download",
+      "specs": {
+        "size": "8x14",
+        "sqft": 99
+      }
     },
     {
       "id": "1854344999",
@@ -501,7 +615,29 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/c/video/upload/ac_none,du_15,q_auto:good/yvh1ztswd1iwgzrpwptz.mp4",
-      "slug": "modern-farmhouse-house-plan-2-story-home-basement-1-601-sqft"
+      "files": [
+        {
+          "name": "StellarsHouse_B.pdf",
+          "kind": "PDF",
+          "size": "1.42 MB",
+          "pages": 7
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "14.57 MB"
+        },
+        {
+          "name": "STELLARSHOUSE_B.dwg",
+          "kind": "AutoCAD drawing (DWG)",
+          "size": "489.32 KB"
+        }
+      ],
+      "slug": "modern-farmhouse-house-plan-2-story-home-basement-1-601-sqft",
+      "specs": {
+        "sqft": 1601,
+        "beds": 4
+      }
     },
     {
       "id": "4503606591",
@@ -545,7 +681,31 @@
       "price_full": 23.84,
       "sale_pct": 20,
       "sale_end": 1798736399,
-      "slug": "24x32-modern-farmhouse-plans-1130-sq-open-living-plan-2-story"
+      "files": [
+        {
+          "name": "Georgia-Blueprints.pdf",
+          "kind": "PDF",
+          "size": "12.09 MB",
+          "pages": 22
+        },
+        {
+          "name": "Georgia.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "2.38 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "9.55 MB"
+        }
+      ],
+      "slug": "24x32-modern-farmhouse-plans-1130-sq-open-living-plan-2-story",
+      "specs": {
+        "size": "24x32",
+        "sqft": 1130,
+        "beds": 3,
+        "baths": 2
+      }
     },
     {
       "id": "4481753020",
@@ -583,14 +743,36 @@
         "sketchup file"
       ],
       "category": "Cabin House Plans",
-      "favorites": 5,
+      "favorites": 6,
       "digital": true,
       "created": 1775116812,
       "price_full": 21.57,
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/592a/a55e7305-3507-4e38-a075-f569b31049c2/vid_v1.mp4",
-      "slug": "14x44-off-grid-cabin-plans-southern-home-style-tiny-house-blueprint"
+      "files": [
+        {
+          "name": "14x44CABIN.pdf",
+          "kind": "PDF",
+          "size": "11.31 MB",
+          "pages": 23
+        },
+        {
+          "name": "14x44CABIN.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "4.06 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "11.89 MB"
+        }
+      ],
+      "slug": "14x44-off-grid-cabin-plans-southern-home-style-tiny-house-blueprint",
+      "specs": {
+        "size": "14x44",
+        "sqft": 616
+      }
     },
     {
       "id": "4514099086",
@@ -634,7 +816,31 @@
       "price_full": 23.84,
       "sale_pct": 20,
       "sale_end": 1798736399,
-      "slug": "24x26-modern-farmhouse-plans-880-sq-ft-3-bedroom-blueprint-basement"
+      "files": [
+        {
+          "name": "24x26-Blueprints.pdf",
+          "kind": "PDF",
+          "size": "16.29 MB",
+          "pages": 18
+        },
+        {
+          "name": "MainModel.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "2.71 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "8.9 MB"
+        }
+      ],
+      "slug": "24x26-modern-farmhouse-plans-880-sq-ft-3-bedroom-blueprint-basement",
+      "specs": {
+        "size": "24x26",
+        "sqft": 880,
+        "beds": 3,
+        "baths": 2
+      }
     },
     {
       "id": "4525149403",
@@ -680,7 +886,26 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/f8ef/953e5c3b-b4a7-4e1c-94d0-cb1a21f2a10a/vid_v1.mp4",
-      "slug": "12x16-airbnb-cabin-plans-tiny-house-with-loft-diy-small-backyard"
+      "files": [
+        {
+          "name": "Cabin12x16.pdf",
+          "kind": "PDF",
+          "size": "7.69 MB",
+          "pages": 30
+        },
+        {
+          "name": "Cabin.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "8.05 MB"
+        }
+      ],
+      "slug": "12x16-airbnb-cabin-plans-tiny-house-with-loft-diy-small-backyard",
+      "specs": {
+        "size": "12x16",
+        "sqft": 192,
+        "baths": 1,
+        "loft": true
+      }
     },
     {
       "id": "4503692302",
@@ -724,7 +949,31 @@
       "price_full": 23.84,
       "sale_pct": 20,
       "sale_end": 1798736399,
-      "slug": "18x24-modern-farmhouse-plans-2-story-tiny-home-blueprint-845-sq-ft"
+      "files": [
+        {
+          "name": "18x242StoryFarmhouse.pdf",
+          "kind": "PDF",
+          "size": "3.33 MB",
+          "pages": 18
+        },
+        {
+          "name": "18x242StoryFarmhouse.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "3.22 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "9.72 MB"
+        }
+      ],
+      "slug": "18x24-modern-farmhouse-plans-2-story-tiny-home-blueprint-845-sq-ft",
+      "specs": {
+        "size": "18x24",
+        "sqft": 845,
+        "beds": 2,
+        "baths": 1
+      }
     },
     {
       "id": "4529372641",
@@ -769,7 +1018,30 @@
       "price_full": 23.84,
       "sale_pct": 20,
       "sale_end": 1798736399,
-      "slug": "24x26-modern-farmhouse-plans-2-bedroom-home-tiny-730-sqft-blueprint"
+      "files": [
+        {
+          "name": "24x26Farmhouse.pdf",
+          "kind": "PDF",
+          "size": "10.09 MB",
+          "pages": 23
+        },
+        {
+          "name": "24x26Farmhouse.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "3.57 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "12.47 MB"
+        }
+      ],
+      "slug": "24x26-modern-farmhouse-plans-2-bedroom-home-tiny-730-sqft-blueprint",
+      "specs": {
+        "size": "24x26",
+        "sqft": 730,
+        "beds": 2
+      }
     },
     {
       "id": "4529384436",
@@ -814,7 +1086,30 @@
       "price_full": 23.84,
       "sale_pct": 20,
       "sale_end": 1798736399,
-      "slug": "24x32-modern-farmhouse-plans-2-story-home-plans-blueprint-970-sqft"
+      "files": [
+        {
+          "name": "24x32Farmhouse.pdf",
+          "kind": "PDF",
+          "size": "11.84 MB",
+          "pages": 23
+        },
+        {
+          "name": "24x32FarmhouseG.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "2.06 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "13.03 MB"
+        }
+      ],
+      "slug": "24x32-modern-farmhouse-plans-2-story-home-plans-blueprint-970-sqft",
+      "specs": {
+        "size": "24x32",
+        "sqft": 970,
+        "baths": 1
+      }
     },
     {
       "id": "4529378106",
@@ -859,7 +1154,31 @@
       "price_full": 23.84,
       "sale_pct": 20,
       "sale_end": 1798736399,
-      "slug": "24x36-modern-farmhouse-plans-1258-sqft-diy-2-story-home-blueprint"
+      "files": [
+        {
+          "name": "24x36Farmhouse.pdf",
+          "kind": "PDF",
+          "size": "12.14 MB",
+          "pages": 23
+        },
+        {
+          "name": "24x36Farmhouse.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "2.37 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "12.72 MB"
+        }
+      ],
+      "slug": "24x36-modern-farmhouse-plans-1258-sqft-diy-2-story-home-blueprint",
+      "specs": {
+        "size": "24x36",
+        "sqft": 1258,
+        "beds": 3,
+        "baths": 2
+      }
     },
     {
       "id": "4479151179",
@@ -904,7 +1223,30 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/db85/fee7f2b1-4d8f-4e78-bbc6-77803dcc6caf/vid_v1.mp4",
-      "slug": "12x40-off-grid-cabin-plans-480-sq-ft-tiny-house-modern-rustic"
+      "files": [
+        {
+          "name": "12x40CABIN.pdf",
+          "kind": "PDF",
+          "size": "7.35 MB",
+          "pages": 22
+        },
+        {
+          "name": "12x40CABIN.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "2.17 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "12.16 MB"
+        }
+      ],
+      "slug": "12x40-off-grid-cabin-plans-480-sq-ft-tiny-house-modern-rustic",
+      "specs": {
+        "size": "12x40",
+        "sqft": 480,
+        "beds": 2
+      }
     },
     {
       "id": "4513229670",
@@ -951,7 +1293,31 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/3827/9a2c8647-5834-49e3-a5aa-1f0e0e1cfb63/vid_v1.mp4",
-      "slug": "14x40-tiny-house-plans-2-bedroom-plan-diy-starter-cabin"
+      "files": [
+        {
+          "name": "LayoutTinyHouse14x40.pdf",
+          "kind": "PDF",
+          "size": "15.81 MB",
+          "pages": 58
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "8.97 MB"
+        },
+        {
+          "name": "14x40TinyHouseONLY.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "8.7 MB"
+        }
+      ],
+      "slug": "14x40-tiny-house-plans-2-bedroom-plan-diy-starter-cabin",
+      "specs": {
+        "size": "14x40",
+        "sqft": 560,
+        "beds": 2,
+        "baths": 1
+      }
     },
     {
       "id": "4493434377",
@@ -995,6 +1361,19 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/c/video/upload/ac_none,du_15,q_auto:good/xcysjqs6c89d4ubqhx0x.mp4",
+      "files": [
+        {
+          "name": "Mud-Kitchen-DIY-Plans.pdf",
+          "kind": "PDF",
+          "size": "1.19 MB",
+          "pages": 18
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "6.83 MB"
+        }
+      ],
       "slug": "diy-mud-kitchen-plans-for-kids-wooden-backyard-sensory-table-build"
     },
     {
@@ -1040,50 +1419,31 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/cde3/d154138a-4f41-4b6d-84f8-2caea4b87760/vid_v1.mp4",
-      "slug": "14x32-off-grid-cabin-plans-448-sq-ft-tiny-house-blueprints"
-    },
-    {
-      "id": "4492888284",
-      "title": "16x24 A Frame House, Loft Cabin Plans, Modern Tiny Home Blueprint (PDF Download)",
-      "description": "Build your own stunning modern A frame house with this detailed 16x24 cabin plan set. Designed for DIY builders, homesteaders, and tiny house enthusiasts, this digital PDF package includes everything needed to construct a stylish loft cabin perfect for weekend retreats, vacation rentals, backyard guest houses, or off-grid living.\n\nThe classic A-frame structure combines timeless architecture with efficient small-space living. With a spacious open interior and cozy sleeping loft, this cabin design maximizes comfort while maintaining a compact footprint.\n\nWhether you're planning a mountain getaway, lake cabin, Airbnb rental, hunting cabin, or minimalist tiny home, these plans are designed to make construction easier and more organized.\n\nFEATURES\n16x24 ft building size\nModern A-frame cabin design\nLoft sleeping area\nOpen-concept living space\nLarge front windows for natural light\nDIY-friendly construction layout\nDigital PDF download\nPrintable building plans\n\nINCLUDED IN THE PDF\nFoundation plan\nFloor plans\nLoft layout\nElevations\nRoof framing details\nWall framing plans\nSection drawings\nConstruction details\nMaterial list\nDimensions and measurements\n\nPERFECT FOR\nTiny house projects\nOff-grid cabins\nAirbnb cabins\nBackyard guest houses\nVacation retreats\nHomestead builds\nDIY cabin construction\nWeekend getaway homes\nDIGITAL DOWNLOAD\n\nThis listing is for a DIGITAL PDF FILE only. No physical product will be shipped.\n\nFiles are available instantly after purchase through Etsy download access.\n\nIMPORTANT\n\nPlease check local building codes and regulations before construction. These plans are intended for informational and educational purposes.",
-      "price": 17.25,
-      "currency": "USD",
-      "url": "https://www.etsy.com/listing/4492888284/16x24-a-frame-cabin-plans-with-loft",
-      "images": [
-        "https://i.etsystatic.com/51727685/r/il/3a86be/8291203947/il_570xN.8291203947_i87e.jpg",
-        "https://i.etsystatic.com/51727685/r/il/f8e9f0/8054627193/il_570xN.8054627193_awxp.jpg",
-        "https://i.etsystatic.com/51727685/r/il/9ae493/8054627741/il_570xN.8054627741_r1cj.jpg",
-        "https://i.etsystatic.com/51727685/r/il/78a568/8006710992/il_570xN.8006710992_3rph.jpg",
-        "https://i.etsystatic.com/51727685/r/il/4f1f2b/8006711120/il_570xN.8006711120_jkqc.jpg",
-        "https://i.etsystatic.com/51727685/r/il/e26be3/8054627719/il_570xN.8054627719_tisn.jpg",
-        "https://i.etsystatic.com/51727685/r/il/d9b480/8054627387/il_570xN.8054627387_bxym.jpg",
-        "https://i.etsystatic.com/51727685/r/il/f99e4d/8054628293/il_570xN.8054628293_5hkl.jpg",
-        "https://i.etsystatic.com/51727685/r/il/e5f693/8054627107/il_570xN.8054627107_bof2.jpg"
+      "files": [
+        {
+          "name": "Cabin14x32Blueprints.pdf",
+          "kind": "PDF",
+          "size": "8.23 MB",
+          "pages": 23
+        },
+        {
+          "name": "14x32.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "7.82 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "12.56 MB"
+        }
       ],
-      "tags": [
-        "a frame cabin plans",
-        "tiny house plans",
-        "cabin plans pdf",
-        "modern cabin plans",
-        "small cabin plans",
-        "vacation cabin",
-        "loft cabin plans",
-        "off grid cabin",
-        "a frame house",
-        "backyard cabin",
-        "airbnb cabin plans",
-        "frame cabin design",
-        "off grid retreat"
-      ],
-      "category": "Cabin House Plans",
-      "favorites": 10,
-      "digital": true,
-      "created": 1776867911,
-      "price_full": 21.57,
-      "sale_pct": 20,
-      "sale_end": 1798736399,
-      "video": "https://v.etsystatic.com/e/videos/99fd/f50e265b-02ba-4d22-ac12-82d2a6811a6d/vid_v1.mp4",
-      "slug": "16x24-a-frame-house-loft-cabin-plans-modern-tiny-home-blueprint"
+      "slug": "14x32-off-grid-cabin-plans-448-sq-ft-tiny-house-blueprints",
+      "specs": {
+        "size": "14x32",
+        "sqft": 448,
+        "beds": 1,
+        "baths": 1
+      }
     },
     {
       "id": "4582833830",
@@ -1123,7 +1483,19 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/a918/2e406362-70f0-4729-a62f-486c442ed515/vid_v1.mp4",
-      "slug": "8x12-studio-shed-plans-backyard-office-blueprint-lean-to-woodworking"
+      "files": [
+        {
+          "name": "8x12_StudioShed_FULL_FINAL.pdf",
+          "kind": "PDF",
+          "size": "7.51 MB",
+          "pages": 68
+        }
+      ],
+      "slug": "8x12-studio-shed-plans-backyard-office-blueprint-lean-to-woodworking",
+      "specs": {
+        "size": "8x12",
+        "sqft": 84
+      }
     },
     {
       "id": "4584804832",
@@ -1170,7 +1542,25 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/da8b/5ad7900b-a4f9-4dcb-ab71-602891ca9958/vid_v1.mp4",
-      "slug": "12x20-off-grid-cabin-plans-tiny-house-with-loft-diy-small-blueprint"
+      "files": [
+        {
+          "name": "Cabin12x20.pdf",
+          "kind": "PDF",
+          "size": "7.59 MB",
+          "pages": 30
+        },
+        {
+          "name": "Cabin12x20.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "8.69 MB"
+        }
+      ],
+      "slug": "12x20-off-grid-cabin-plans-tiny-house-with-loft-diy-small-blueprint",
+      "specs": {
+        "size": "12x20",
+        "sqft": 240,
+        "loft": true
+      }
     },
     {
       "id": "4479147044",
@@ -1215,7 +1605,32 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/a103/0281807f-6014-47da-a9f8-5c443e4823ee/vid_v1.mp4",
-      "slug": "12x24-off-grid-cabin-plan-tiny-house-loft-starter-home-design"
+      "files": [
+        {
+          "name": "Cabin12x24Blueprints.pdf",
+          "kind": "PDF",
+          "size": "7.41 MB",
+          "pages": 22
+        },
+        {
+          "name": "12x24.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "7.78 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "12.54 MB"
+        }
+      ],
+      "slug": "12x24-off-grid-cabin-plan-tiny-house-loft-starter-home-design",
+      "specs": {
+        "size": "12x24",
+        "sqft": 288,
+        "beds": 1,
+        "baths": 1,
+        "loft": true
+      }
     },
     {
       "id": "4582830334",
@@ -1255,7 +1670,19 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/ea56/abffa715-a6d6-4c45-ae61-58fb20acdb49/vid_v1.mp4",
-      "slug": "8x12-studio-shed-plans-backyard-office-blueprint-lean-to-diy-building"
+      "files": [
+        {
+          "name": "8x12_StudioShed_FULL_FINAL.pdf",
+          "kind": "PDF",
+          "size": "12.01 MB",
+          "pages": 68
+        }
+      ],
+      "slug": "8x12-studio-shed-plans-backyard-office-blueprint-lean-to-diy-building",
+      "specs": {
+        "size": "8x12",
+        "sqft": 84
+      }
     },
     {
       "id": "4578448250",
@@ -1297,7 +1724,32 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/9356/d053681a-ef59-4c90-a1d7-fb9beb1a2573/vid_v1.mp4",
-      "slug": "12x18-off-grid-cabin-plans-tiny-house-with-loft-diy-small-blueprint"
+      "files": [
+        {
+          "name": "Cabin_12x18_Modern_Black_Priced_MTO_BOQ_Rev02.pdf",
+          "kind": "PDF",
+          "size": "18.88 MB",
+          "pages": 51
+        },
+        {
+          "name": "Cabin12x18ModernBlack.pdf",
+          "kind": "PDF",
+          "size": "7.15 MB",
+          "pages": 30
+        },
+        {
+          "name": "Cabin12x18.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "8.41 MB"
+        }
+      ],
+      "slug": "12x18-off-grid-cabin-plans-tiny-house-with-loft-diy-small-blueprint",
+      "specs": {
+        "size": "12x18",
+        "sqft": 216,
+        "baths": 1,
+        "loft": true
+      }
     },
     {
       "id": "4578462082",
@@ -1337,7 +1789,19 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/2090/bed2041e-a79f-4911-87ef-1aca7980e2ef/vid_v1.mp4",
-      "slug": "6x12-shed-plans-garden-office-shed-woodworking-project-pdf-download"
+      "files": [
+        {
+          "name": "OfficeShed_6x12.pdf",
+          "kind": "PDF",
+          "size": "6.78 MB",
+          "pages": 66
+        }
+      ],
+      "slug": "6x12-shed-plans-garden-office-shed-woodworking-project-pdf-download",
+      "specs": {
+        "size": "6x12",
+        "sqft": 72
+      }
     },
     {
       "id": "4578458966",
@@ -1377,7 +1841,19 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/be46/d18b6c3d-d841-462f-8f2d-bdc663d14f38/vid_v1.mp4",
-      "slug": "6x12-shed-plans-garden-office-shed-woodworking-project-pdf-download-2"
+      "files": [
+        {
+          "name": "6x12_OfficeShed_FULLPackage.pdf",
+          "kind": "PDF",
+          "size": "5.82 MB",
+          "pages": 66
+        }
+      ],
+      "slug": "6x12-shed-plans-garden-office-shed-woodworking-project-pdf-download-2",
+      "specs": {
+        "size": "6x12",
+        "sqft": 72
+      }
     },
     {
       "id": "4525154156",
@@ -1423,7 +1899,26 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/5aba/93bb24d9-6cfc-44ba-9aaf-56b475e585f7/vid_v1.mp4",
-      "slug": "12x18-off-grid-cabin-plans-tiny-house-with-loft-diy-small-blueprint-2"
+      "files": [
+        {
+          "name": "Cabin12x18.pdf",
+          "kind": "PDF",
+          "size": "7.63 MB",
+          "pages": 30
+        },
+        {
+          "name": "Cabin12x18.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "8.35 MB"
+        }
+      ],
+      "slug": "12x18-off-grid-cabin-plans-tiny-house-with-loft-diy-small-blueprint-2",
+      "specs": {
+        "size": "12x18",
+        "sqft": 216,
+        "baths": 1,
+        "loft": true
+      }
     },
     {
       "id": "4514091800",
@@ -1467,7 +1962,31 @@
       "price_full": 23.84,
       "sale_pct": 20,
       "sale_end": 1798736399,
-      "slug": "16x32-farmhouse-plans-2-bedroom-house-cottage-blueprint-850-sq-ft"
+      "files": [
+        {
+          "name": "16x32-Blueprints.pdf",
+          "kind": "PDF",
+          "size": "14.33 MB",
+          "pages": 18
+        },
+        {
+          "name": "MainModel.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "2.93 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "9.39 MB"
+        }
+      ],
+      "slug": "16x32-farmhouse-plans-2-bedroom-house-cottage-blueprint-850-sq-ft",
+      "specs": {
+        "size": "16x32",
+        "sqft": 850,
+        "beds": 2,
+        "baths": 1
+      }
     },
     {
       "id": "4503665311",
@@ -1511,7 +2030,31 @@
       "price_full": 23.84,
       "sale_pct": 20,
       "sale_end": 1798736399,
-      "slug": "18x24-tiny-house-plans-1-5-story-modern-farmhouse-cottage-small-cabin"
+      "files": [
+        {
+          "name": "18X24TINYHOUSEPLANS.pdf",
+          "kind": "PDF",
+          "size": "3.78 MB",
+          "pages": 20
+        },
+        {
+          "name": "18X24TINYHOUSEPLANS.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "4.11 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "9.25 MB"
+        }
+      ],
+      "slug": "18x24-tiny-house-plans-1-5-story-modern-farmhouse-cottage-small-cabin",
+      "specs": {
+        "size": "18x24",
+        "sqft": 432,
+        "beds": 1,
+        "baths": 1
+      }
     },
     {
       "id": "4503625734",
@@ -1555,7 +2098,30 @@
       "price_full": 23.84,
       "sale_pct": 20,
       "sale_end": 1798736399,
-      "slug": "24x32-modern-farmhouse-plans-970-sq-ft-open-living-plan-2-story"
+      "files": [
+        {
+          "name": "Virginia-Blueprints.pdf",
+          "kind": "PDF",
+          "size": "10.54 MB",
+          "pages": 22
+        },
+        {
+          "name": "Virginia.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "1.9 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "10 MB"
+        }
+      ],
+      "slug": "24x32-modern-farmhouse-plans-970-sq-ft-open-living-plan-2-story",
+      "specs": {
+        "size": "24x32",
+        "sqft": 970,
+        "baths": 1
+      }
     },
     {
       "id": "4503619108",
@@ -1599,7 +2165,31 @@
       "price_full": 23.84,
       "sale_pct": 20,
       "sale_end": 1798736399,
-      "slug": "24x32-modern-farmhouse-plans-1161-sq-ft-open-living-plan-2-story"
+      "files": [
+        {
+          "name": "Marilyn-Blueprints.pdf",
+          "kind": "PDF",
+          "size": "10.71 MB",
+          "pages": 22
+        },
+        {
+          "name": "Marilyn.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "1.6 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "9.69 MB"
+        }
+      ],
+      "slug": "24x32-modern-farmhouse-plans-1161-sq-ft-open-living-plan-2-story",
+      "specs": {
+        "size": "24x32",
+        "sqft": 1161,
+        "beds": 4,
+        "baths": 2
+      }
     },
     {
       "id": "4503599505",
@@ -1644,7 +2234,31 @@
       "price_full": 23.84,
       "sale_pct": 20,
       "sale_end": 1798736399,
-      "slug": "24x32-modern-farmhouse-plans-923-sq-ft-open-living-plan-house"
+      "files": [
+        {
+          "name": "CarolineBlueprints.pdf",
+          "kind": "PDF",
+          "size": "11.47 MB",
+          "pages": 22
+        },
+        {
+          "name": "Caroline.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "1.67 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "10.12 MB"
+        }
+      ],
+      "slug": "24x32-modern-farmhouse-plans-923-sq-ft-open-living-plan-house",
+      "specs": {
+        "size": "24x32",
+        "sqft": 923,
+        "beds": 2,
+        "baths": 1
+      }
     },
     {
       "id": "4514095488",
@@ -1688,7 +2302,31 @@
       "price_full": 23.84,
       "sale_pct": 20,
       "sale_end": 1798736399,
-      "slug": "16x28-farmhouse-plans-2-bedroom-tiny-house-blueprint"
+      "files": [
+        {
+          "name": "16x28-Blueprints.pdf",
+          "kind": "PDF",
+          "size": "10.34 MB",
+          "pages": 18
+        },
+        {
+          "name": "MainModel.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "2.72 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "9.09 MB"
+        }
+      ],
+      "slug": "16x28-farmhouse-plans-2-bedroom-tiny-house-blueprint",
+      "specs": {
+        "size": "16x28",
+        "sqft": 740,
+        "beds": 2,
+        "baths": 1
+      }
     },
     {
       "id": "4515038508",
@@ -1733,7 +2371,31 @@
       "sale_pct": 20,
       "sale_end": 1798736399,
       "video": "https://v.etsystatic.com/e/videos/21d2/12339473-f335-418c-97b5-704925579c0a/vid_v1.mp4",
-      "slug": "14x40-off-grid-cabin-plans-diy-tiny-home-560-sqft-small-cottage"
+      "files": [
+        {
+          "name": "14x40CABIN.pdf",
+          "kind": "PDF",
+          "size": "10.3 MB",
+          "pages": 23
+        },
+        {
+          "name": "14x40CABIN.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "3.85 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "11.8 MB"
+        }
+      ],
+      "slug": "14x40-off-grid-cabin-plans-diy-tiny-home-560-sqft-small-cottage",
+      "specs": {
+        "size": "14x40",
+        "sqft": 560,
+        "beds": 1,
+        "baths": 1
+      }
     },
     {
       "id": "4516354636",
@@ -1775,6 +2437,14 @@
       "price_full": 9.93,
       "sale_pct": 20,
       "sale_end": 1798736399,
+      "files": [
+        {
+          "name": "WelcomeSignLayout.pdf",
+          "kind": "PDF",
+          "size": "2.62 MB",
+          "pages": 10
+        }
+      ],
       "slug": "welcome-planter-box-plans-porch-sign-stand-with-flower-beginner"
     },
     {
@@ -1819,7 +2489,249 @@
       "price_full": 23.84,
       "sale_pct": 20,
       "sale_end": 1798736399,
-      "slug": "16x28-farmhouse-plans-2-bedroom-house-cottage-blueprint"
+      "files": [
+        {
+          "name": "16x28-Blueprints.pdf",
+          "kind": "PDF",
+          "size": "7 MB",
+          "pages": 18
+        },
+        {
+          "name": "MainModel.skp",
+          "kind": "SketchUp 3D model (SKP)",
+          "size": "2.83 MB"
+        },
+        {
+          "name": "Picture.zip",
+          "kind": "Images (ZIP)",
+          "size": "9.7 MB"
+        }
+      ],
+      "slug": "16x28-farmhouse-plans-2-bedroom-house-cottage-blueprint",
+      "specs": {
+        "size": "16x28",
+        "sqft": 850,
+        "beds": 2,
+        "baths": 1
+      }
+    },
+    {
+      "id": "4647494031",
+      "title": "10x8 Sauna Plans | Glass Front Sauna, Backyard Spa, Imperial & Metric",
+      "description": "10x8 outdoor sauna plans - build your own outdoor sauna with this complete, step-by-step DIY plan set (142 pages + 31 construction drawing sheets). Instant digital download - open it on any screen or print it.\n\nLooking for glass front sauna or backyard spa? This download keeps the whole build clear and organized. DIY builders who searched for build your own sauna or sauna instructions find it all in one place. Many buyers search for sauna building guide and sauna blueprint; this set covers both, from the first layout to the final detail. Weekend makers who look for diy sauna guide and 4 person sauna get every size and every part listed. Whether you call your project modern sauna pdf or outdoor sauna diy, the plan walks you through it step by step. If building plans or woodworking project is on your list this year, the pages read well on a screen and on paper.\n\nThese outdoor sauna plans take you from the empty site to the first steam: every board is listed, cut and numbered, every step is illustrated in 3D, and every connection is drawn like a professional architect's detail. Clear instructions and a complete material list - most of it standard lumber from the home center, with the special items (heater, tempered glass, sauna paneling) named with their sizes.\n\n★ WHY BUYERS CHOOSE THESE PLANS\n• Permit documentation package - most competing plans don't include this\n• Step-by-step guide: 26 illustrated build steps - few competing plans include this\n• Electrical plan + heater sizing - most competing plans don't include this\n• Ventilation calculation - most competing plans don't include this\n• Construction drawings: 31 construction drawing sheets\n• Beginner friendly\n\n★ WHAT YOU GET\n• Step-by-step build guide: 26 illustrated steps from the concrete slab to the finished sauna\n• Shopping list, material specification, fastener schedule\n• Cut list with cutting diagrams (every board numbered)\n• Construction drawings: plans, elevations, sections, framing and connection details\n• Heater sizing (11 kW), electrical plan and ventilation calculation\n• Design & code checklist and a permit documentation package\n• The complete plan set in METRIC too (Metric Plan PDF + Metric Documents PDF, millimetres)\n• Source files ZIP: photo-real renderings, 3D model (SketchUp DAE, GLB, OBJ, STL) and editable XLSX lists\n\n★ DETAILS\n• Footprint 10'x8' · seats 4 people · Lean-To · glass front\n• Imperial (feet / inches) AND metric (millimetres) plan sets · ISO A4 landscape, prints well on US Letter\n\n★ THE BUILD, STEP BY STEP\n1. Foundation: Slab, Drain & Anchor Bolts\n2. Assemble Front Wall Frame (W1)\n3. Assemble Back Wall Frame (W2)\n4. Assemble Left Wall Frame (W3)\n5. Assemble Right Wall Frame (W4)\n6. Raise, Connect & Anchor the Walls\n7. Ceiling Joists & Ceiling Deck (C1)\n8. Roof Framing (R1)\n9. Roof Sheathing & Metal Roofing Installation\n10. Wall Sheathing, House Wrap & Flashing\n11. Door Frame & Door\n12. Window Frames & Glass\n13. Exterior Siding & Trim\n14. Electrical Rough-In\n15. Insulation\n16. Vapor Barrier (Sauna Foil)\n17. Furring Strips\n18. Ceiling Paneling\n19. Wall Paneling\n20. Vents & Ventilation\n21. Interior Trim\n22. Floor Waterproofing, Finish & Duckboard\n23. Benches\n24. Bench Lighting\n25. Heater, Sensor, Fence & Accessories\n26. Commissioning & Handover\n\n★ SKILL & TOOLS\n• Skill level: moderate - for a DIYer who has worked with framing lumber before\n• Basic tools: circular saw, drill/driver, level, square, tape measure (full tool list included)\n• Planned build time: about 21 work days with a helper (schedule included)\n• The electrical connection is made by a licensed electrician\n\n★ FREQUENTLY ASKED\n• Can I change the size? The plan is drawn and checked for this exact size; another size needs its own plan.\n• Is the heater included? No - the plan sizes the heater and shows the wiring and clearances.\n• Metric? Yes - you get the plans twice: imperial (feet / inches) and metric (millimetres, lumber by actual size such as 38x89). Cost estimator prices are in USD.\n\n★ HOW IT WORKS\n1. Purchase → 2. Download the files instantly → 3. Print or open on a tablet → 4. Start building\n\n★ PLEASE NOTE\n• This is a digital product - no physical item will be shipped.\n• Check the plans against your local building codes before you build; electrical work by a licensed electrician.\n• Because of the digital nature, downloads are non-refundable - message us with any question, we answer quickly.",
+      "price": 15.69,
+      "currency": "USD",
+      "url": "https://www.etsy.com/listing/4647494031/10x8-sauna-plans-glass-front-sauna",
+      "images": [
+        "https://i.etsystatic.com/67413210/r/il/4445cc/9092786840/il_570xN.9092786840_c765.jpg",
+        "https://i.etsystatic.com/67413210/r/il/4558bb/9140613251/il_570xN.9140613251_kw5x.jpg",
+        "https://i.etsystatic.com/67413210/r/il/704dba/9092787092/il_570xN.9092787092_3ob7.jpg",
+        "https://i.etsystatic.com/67413210/r/il/bb7dbc/9140613543/il_570xN.9140613543_247i.jpg",
+        "https://i.etsystatic.com/67413210/r/il/b81c47/9140613763/il_570xN.9140613763_lxn5.jpg",
+        "https://i.etsystatic.com/67413210/r/il/33062c/9092787612/il_570xN.9092787612_88iw.jpg",
+        "https://i.etsystatic.com/67413210/r/il/adc9a4/9140614129/il_570xN.9140614129_nqfp.jpg",
+        "https://i.etsystatic.com/67413210/r/il/52e256/9140614341/il_570xN.9140614341_crkp.jpg",
+        "https://i.etsystatic.com/67413210/r/il/0715ee/9092788204/il_570xN.9092788204_4fyd.jpg",
+        "https://i.etsystatic.com/67413210/r/il/cad091/9092788352/il_570xN.9092788352_fwny.jpg",
+        "https://i.etsystatic.com/67413210/r/il/3a15a4/9140614901/il_570xN.9140614901_c6cf.jpg",
+        "https://i.etsystatic.com/67413210/r/il/e9b99d/9092788602/il_570xN.9092788602_a06q.jpg",
+        "https://i.etsystatic.com/67413210/r/il/339527/9092788778/il_570xN.9092788778_q7er.jpg",
+        "https://i.etsystatic.com/67413210/r/il/e47c0c/9140615231/il_570xN.9140615231_fh67.jpg",
+        "https://i.etsystatic.com/67413210/r/il/510def/9092789146/il_570xN.9092789146_nxn8.jpg"
+      ],
+      "tags": [
+        "sauna plans",
+        "glass front sauna",
+        "backyard spa",
+        "build your own sauna",
+        "sauna instructions",
+        "sauna building guide",
+        "sauna blueprint",
+        "diy sauna guide",
+        "4 person sauna",
+        "modern sauna pdf",
+        "outdoor sauna diy",
+        "building plans",
+        "woodworking project"
+      ],
+      "category": "Outdoor Sauna Plans",
+      "favorites": 0,
+      "digital": true,
+      "created": 1798081036,
+      "price_full": 31.39,
+      "sale_pct": 50,
+      "sale_end": 1798736399,
+      "video": "https://v.etsystatic.com/e/videos/35aa/80f6aa43-0c72-418a-a828-4463fb89f388/vid_v1.mp4",
+      "gumroad": "https://draftspaceco.gumroad.com/l/epnfp",
+      "gumroad_price": 22.5,
+      "store": "DraftSpaceCo",
+      "files": [
+        {
+          "name": "1_10ftx8ft_Sauna_Plan.pdf",
+          "kind": "PDF",
+          "size": "18.81 MB",
+          "pages": 148
+        },
+        {
+          "name": "2_10ftx8ft_Sauna_Documents.pdf",
+          "kind": "PDF",
+          "size": "6.68 MB",
+          "pages": 44
+        },
+        {
+          "name": "3_3.0mx2.4m_Sauna_Metric_Plan.pdf",
+          "kind": "PDF",
+          "size": "18.83 MB",
+          "pages": 150
+        },
+        {
+          "name": "4_3.0mx2.4m_Sauna_Metric_Documents.pdf",
+          "kind": "PDF",
+          "size": "6.63 MB",
+          "pages": 45
+        },
+        {
+          "name": "5_10ftx8ft_Sauna_Source_Files.zip",
+          "kind": "Source files (ZIP)",
+          "size": "2.97 MB"
+        }
+      ],
+      "slug": "10x8-sauna-plans-glass-front-sauna-backyard-spa-imperial-metric",
+      "specs": {
+        "size": "10x8",
+        "sqft": 80
+      },
+      "sample": {
+        "file": "samples/plans/10ftx8ft-sauna-plan-sample-4647494031.pdf",
+        "pages": 10
+      }
+    },
+    {
+      "id": "g-pvaDqQOq_tzubqGiZXMifg==",
+      "title": "8x9 Outdoor Sauna Plans - DIY Build Guide PDF, Blueprints & Cut List",
+      "description": "8x9 sauna plans - build your own outdoor sauna with this complete, beginner-friendly DIY plan set (149 pages + 32 construction drawing sheets). Instant digital download - start building this weekend.\nThese outdoor sauna plans take you from the empty site to the first steam: every board is listed, cut and numbered, every step is illustrated in 3D, and every connection is drawn like a professional architect's detail. No guesswork, no missing parts, no expensive kit - just clear instructions, standard lumber from your local home center and a plan you can trust.\nWhy Buyers Choose These Plans\nCut list + cutting diagrams - most competing plans don't include this\n3D model (SketchUp / GLB / OBJ / STL) - most competing plans don't include this\nPermit documentation package - most competing plans don't include this\nShopping / material list - few competing plans include this\nStep-by-step guide: 30 illustrated build steps - few competing plans include this\nElectrical plan + heater sizing - most competing plans don't include this\nWhat You Get\nStep-by-step build guide: 30 illustrated steps from the concrete slab to the finished sauna\nShopping list, material specification, fastener schedule\nCut list with cutting diagrams (every board numbered)\nConstruction drawings: plans, elevations, sections, framing and connection details\nHeater sizing (12 kW), electrical plan and ventilation calculation\nDesign & code checklist and a permit documentation package\nPhoto-real renderings (ZIP) + 3D model (SketchUp DAE, GLB, OBJ, STL)\nDetails\nFootprint 8'x9' · seats 2 people · Gable Roof · glass front\nImperial units (feet / inches) · ISO A4 landscape, prints well on US Letter\nThe Build, Step By Step\nFoundation: Slab, Drain & Anchor Bolts\nAssemble Front Wall Frame (W1)\nAssemble Back Wall Frame (W2)\nAssemble Left Wall Frame (W3)\nAssemble Right Wall Frame (W4)\nRaise, Connect & Anchor the Walls\nCeiling Joists & Ceiling Deck (C1)\nPorch Frame: Posts, Beams & Deck\nRoof Framing (R1)\nRoof Sheathing & Metal Roofing Installation\nWall Sheathing, House Wrap & Flashing\nDoor Frame & Folding Glass Door\nWindow Frames & Glass\nExterior Siding & Trim\nEntry Recess Lining\nBase Skirt / Plinth\nElectrical Rough-In\nInsulation\nVapor Barrier (Sauna Foil)\nFurring Strips\nCeiling Paneling\nWall Paneling\nVents & Ventilation\nInterior Trim\nLED Accent Lighting\nBenches\nBench Lighting\nHeater, Sensor, Fence & Accessories\nFloor Waterproofing & Duckboard\nCommissioning & Handover\nSkill & Tools\nSkill level: confident beginner / weekend DIYer\nBasic tools: circular saw, drill/driver, level, square, tape measure (full tool list included)\nTypical build time: a few weekends with a helper\nFrequently Asked\nCan I change the size? The plan is drawn for this footprint; small changes are explained in the notes.\nIs the heater included? No - the plan sizes the heater and shows the wiring and clearances.\nMetric? Dimensions are imperial; the shopping list names standard US lumber sizes.\nGood For8x9 sauna plans, glass front sauna, gable sauna plans, black sauna plans, small sauna plans, insulated sauna, electric sauna, sauna plans, diy sauna plans, sauna construction, sauna instructions, sauna blueprint, outdoor sauna plans, cut list, electric or wood, sauna blueprints\nHow It WorksPurchase → 2. Download the files instantly → 3. Print or open on a tablet → 4. Start buildingPlease Note\nThis is a digital product - no physical item will be shipped.\nCheck the plans against your local building codes before you build; electrical work by a licensed electrician.\nBecause of the digital nature, downloads are non-refundable - message us with any question, we answer quickly.",
+      "price": 24.99,
+      "currency": "USD",
+      "gumroad": "https://draftspaceco.gumroad.com/l/oltwag",
+      "images": [
+        "https://public-files.gumroad.com/7aj7jb5yp7wevobz9yelkfzd70ca"
+      ],
+      "tags": [
+        "sauna plans",
+        "diy sauna plans",
+        "electric sauna",
+        "gable sauna plans",
+        "glass front sauna",
+        "insulated sauna",
+        "outdoor sauna plans",
+        "sauna blueprint",
+        "sauna construction",
+        "sauna instructions",
+        "small sauna plans",
+        "8x9 sauna plans",
+        "black sauna plans"
+      ],
+      "category": "Outdoor Sauna Plans",
+      "favorites": 0,
+      "digital": true,
+      "created": 0,
+      "store": "DraftSpaceCo",
+      "slug": "8x9-outdoor-sauna-plans-diy-build-guide-pdf-blueprints-cut-list",
+      "specs": {
+        "size": "8x9",
+        "sqft": 72
+      }
+    },
+    {
+      "id": "4647511813",
+      "title": "8x10 Sauna Plans | Glass Front Sauna, Garden Project, Imperial & Metric",
+      "description": "8x10 outdoor sauna plans - build your own outdoor sauna with this complete, step-by-step DIY plan set (143 pages + 31 construction drawing sheets). Instant digital download - open it on any screen or print it.\n\nLooking for glass front sauna or garden project? This download keeps the whole build clear and organized. DIY builders who searched for build your own sauna or sauna instructions find it all in one place. Many buyers search for sauna building guide and sauna blueprint; this set covers both, from the first layout to the final detail. Weekend makers who look for diy sauna guide and modern sauna pdf get every size and every part listed. Whether you call your project backyard spa or outdoor sauna diy, the plan walks you through it step by step. If building plans or 3 person sauna is on your list this year, the pages read well on a screen and on paper.\n\nThese outdoor sauna plans take you from the empty site to the first steam: every board is listed, cut and numbered, every step is illustrated in 3D, and every connection is drawn like a professional architect's detail. Clear instructions and a complete material list - most of it standard lumber from the home center, with the special items (heater, tempered glass, sauna paneling) named with their sizes.\n\n★ WHY BUYERS CHOOSE THESE PLANS\n• Permit documentation package - most competing plans don't include this\n• Step-by-step guide: 26 illustrated build steps - few competing plans include this\n• Electrical plan + heater sizing - most competing plans don't include this\n• Ventilation calculation - most competing plans don't include this\n• Construction drawings: 31 construction drawing sheets\n• Beginner friendly\n\n★ WHAT YOU GET\n• Step-by-step build guide: 26 illustrated steps from the concrete slab to the finished sauna\n• Shopping list, material specification, fastener schedule\n• Cut list with cutting diagrams (every board numbered)\n• Construction drawings: plans, elevations, sections, framing and connection details\n• Heater sizing (11 kW), electrical plan and ventilation calculation\n• Design & code checklist and a permit documentation package\n• The complete plan set in METRIC too (Metric Plan PDF + Metric Documents PDF, millimetres)\n• Source files ZIP: photo-real renderings, 3D model (SketchUp DAE, GLB, OBJ, STL) and editable XLSX lists\n\n★ DETAILS\n• Footprint 8'x10' · seats 3 people · Lean-To · glass front\n• Imperial (feet / inches) AND metric (millimetres) plan sets · ISO A4 landscape, prints well on US Letter\n\n★ THE BUILD, STEP BY STEP\n1. Foundation: Slab, Drain & Anchor Bolts\n2. Assemble Front Wall Frame (W1)\n3. Assemble Back Wall Frame (W2)\n4. Assemble Left Wall Frame (W3)\n5. Assemble Right Wall Frame (W4)\n6. Raise, Connect & Anchor the Walls\n7. Ceiling Joists & Ceiling Deck (C1)\n8. Roof Framing (R1)\n9. Roof Sheathing & Metal Roofing Installation\n10. Wall Sheathing, House Wrap & Flashing\n11. Door Frame & Door\n12. Window Frames & Glass\n13. Exterior Siding & Trim\n14. Electrical Rough-In\n15. Insulation\n16. Vapor Barrier (Sauna Foil)\n17. Furring Strips\n18. Ceiling Paneling\n19. Wall Paneling\n20. Vents & Ventilation\n21. Interior Trim\n22. Floor Waterproofing, Finish & Duckboard\n23. Benches\n24. Bench Lighting\n25. Heater, Sensor, Fence & Accessories\n26. Commissioning & Handover\n\n★ SKILL & TOOLS\n• Skill level: moderate - for a DIYer who has worked with framing lumber before\n• Basic tools: circular saw, drill/driver, level, square, tape measure (full tool list included)\n• Planned build time: about 21 work days with a helper (schedule included)\n• The electrical connection is made by a licensed electrician\n\n★ FREQUENTLY ASKED\n• Can I change the size? The plan is drawn and checked for this exact size; another size needs its own plan.\n• Is the heater included? No - the plan sizes the heater and shows the wiring and clearances.\n• Metric? Yes - you get the plans twice: imperial (feet / inches) and metric (millimetres, lumber by actual size such as 38x89). Cost estimator prices are in USD.\n\n★ HOW IT WORKS\n1. Purchase → 2. Download the files instantly → 3. Print or open on a tablet → 4. Start building\n\n★ PLEASE NOTE\n• This is a digital product - no physical item will be shipped.\n• Check the plans against your local building codes before you build; electrical work by a licensed electrician.\n• Because of the digital nature, downloads are non-refundable - message us with any question, we answer quickly.",
+      "price": 20.4,
+      "currency": "USD",
+      "url": "https://www.etsy.com/listing/4647511813/8x10-sauna-plans-glass-front-sauna",
+      "images": [
+        "https://i.etsystatic.com/69628025/r/il/58d878/9140723793/il_570xN.9140723793_gysj.jpg",
+        "https://i.etsystatic.com/69628025/r/il/462d39/9140723921/il_570xN.9140723921_p1ui.jpg",
+        "https://i.etsystatic.com/69628025/r/il/60e14d/9140724087/il_570xN.9140724087_g0mt.jpg",
+        "https://i.etsystatic.com/69628025/r/il/68f5db/9092897200/il_570xN.9092897200_4fbs.jpg",
+        "https://i.etsystatic.com/69628025/r/il/930e9a/9140724489/il_570xN.9140724489_g1ul.jpg",
+        "https://i.etsystatic.com/69628025/r/il/14fa52/9092897634/il_570xN.9092897634_6gst.jpg",
+        "https://i.etsystatic.com/69628025/r/il/5e30ba/9140724865/il_570xN.9140724865_84fl.jpg",
+        "https://i.etsystatic.com/69628025/r/il/eab61d/9140725059/il_570xN.9140725059_6v0u.jpg",
+        "https://i.etsystatic.com/69628025/r/il/fa0901/9092898252/il_570xN.9092898252_h5y1.jpg",
+        "https://i.etsystatic.com/69628025/r/il/74a39c/9140725553/il_570xN.9140725553_8zo1.jpg",
+        "https://i.etsystatic.com/69628025/r/il/0ff87d/9140725757/il_570xN.9140725757_asst.jpg",
+        "https://i.etsystatic.com/69628025/r/il/519a59/9092898744/il_570xN.9092898744_8bre.jpg",
+        "https://i.etsystatic.com/69628025/r/il/d32bf9/9092898962/il_570xN.9092898962_659p.jpg",
+        "https://i.etsystatic.com/69628025/r/il/42d9e8/9092899062/il_570xN.9092899062_thx5.jpg",
+        "https://i.etsystatic.com/69628025/r/il/e1382d/9092899228/il_570xN.9092899228_40nx.jpg"
+      ],
+      "tags": [
+        "sauna plans",
+        "glass front sauna",
+        "garden project",
+        "build your own sauna",
+        "sauna instructions",
+        "sauna building guide",
+        "sauna blueprint",
+        "diy sauna guide",
+        "modern sauna pdf",
+        "backyard spa",
+        "outdoor sauna diy",
+        "building plans",
+        "3 person sauna"
+      ],
+      "category": "Outdoor Sauna Plans",
+      "favorites": 0,
+      "digital": true,
+      "created": 1798082934,
+      "price_full": 31.39,
+      "sale_pct": 35,
+      "sale_end": 1798736399,
+      "video": "https://v.etsystatic.com/e/videos/ae13/6580d2a1-cfc6-4b8e-a5d4-ec09ab597aab/vid_v1.mp4",
+      "gumroad": "https://vellum5.gumroad.com/l/uwefdo",
+      "gumroad_price": 22.5,
+      "store": "VellumDraft",
+      "files": [
+        {
+          "name": "1_8ftx10ft_Sauna_Plan.pdf",
+          "kind": "PDF",
+          "size": "18.52 MB",
+          "pages": 143
+        },
+        {
+          "name": "2_8ftx10ft_Sauna_Documents.pdf",
+          "kind": "PDF",
+          "size": "7.11 MB",
+          "pages": 44
+        },
+        {
+          "name": "3_2.4mx3.0m_Sauna_Metric_Plan.pdf",
+          "kind": "PDF",
+          "size": "18.56 MB",
+          "pages": 146
+        },
+        {
+          "name": "4_2.4mx3.0m_Sauna_Metric_Documents.pdf",
+          "kind": "PDF",
+          "size": "6.84 MB",
+          "pages": 45
+        },
+        {
+          "name": "5_8ftx10ft_Sauna_Source_Files.zip",
+          "kind": "Source files (ZIP)",
+          "size": "2.97 MB"
+        }
+      ],
+      "slug": "8x10-sauna-plans-glass-front-sauna-garden-project-imperial-metric",
+      "specs": {
+        "size": "8x10",
+        "sqft": 80
+      },
+      "sample": {
+        "file": "samples/plans/8ftx10ft-sauna-plan-sample-4647511813.pdf",
+        "pages": 10
+      }
     }
   ]
 }
